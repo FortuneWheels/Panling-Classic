@@ -1,0 +1,187 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:magma_cream",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:earth\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.earth"
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:blaze_rod",
+          "weight": 3,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:fire\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.fire"
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ]
+        }
+      ],
+      "condition": {
+        "chance": 0.75,
+        "type": "minecraft:random_chance"
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:coal",
+          "weight": 7,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:coal\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.coal"
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:gold_nugget",
+          "weight": 14,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:copper_cash\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.copper"
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:gold_ingot",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:gold_ingot\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.gold"
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ]
+        }
+      ],
+      "condition": {
+        "chance": 0.5,
+        "type": "minecraft:random_chance"
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:nether_star",
+          "weight": 30,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:relive_stone\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.relifestone"
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ],
+      "condition": {
+        "chance": 0.02,
+        "type": "minecraft:random_chance"
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "name": "minecraft:iron_ingot",
+          "type": "minecraft:item",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:silver_ticket\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.silver"
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ],
+      "condition": {
+        "chance": 0.02,
+        "type": "minecraft:random_chance"
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "pld:south/job2"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "pld:south/honor_head_enchant6"
+        }
+      ]
+    }
+  ]
+}

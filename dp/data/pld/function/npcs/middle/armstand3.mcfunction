@@ -1,0 +1,4 @@
+execute if block 84 44 170 hopper{Items:[{id:"minecraft:gold_ingot",components:{"minecraft:custom_data":{id:"panling:gold_ingot"}}}]} run tellraw @s {"translate":"pl.info.armor_stand5b"}
+execute if block 84 44 170 hopper{Items:[{id:"minecraft:gold_ingot",count:1,components:{"minecraft:custom_data":{id:"panling:gold_ingot"}}}]} run give @s minecraft:nether_star[minecraft:custom_data={id:"panling:relive_stone"},minecraft:custom_name={translate:"pl.item.name.relifestone"}]
+execute if block 84 44 170 hopper{Items:[{id:"minecraft:gold_ingot",count:2,components:{"minecraft:custom_data":{id:"panling:gold_ingot"}}}]} run give @s minecraft:nether_star[minecraft:custom_data={id:"panling:relive_stone"},minecraft:custom_name={translate:"pl.item.name.relifestone"}] 2
+data merge block 84 44 170 {Items:[]}

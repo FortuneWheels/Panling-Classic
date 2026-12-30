@@ -1,0 +1,32 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:blaze_rod",
+          "weight": 2,
+          "condition": {
+            "entity": "attacker",
+            "scores": {
+              "job": 2
+            },
+            "type": "minecraft:entity_scores"
+          },
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:fire\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.fire"
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

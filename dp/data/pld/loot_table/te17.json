@@ -1,0 +1,229 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "magma_cream",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:earth\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.earth"
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 2,
+                "min": 0
+              },
+              "type": "minecraft:set_count"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 60
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 25,
+          "name": "minecraft:orange_dye",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:te2\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.te2"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.te2a"
+                  },
+                  {
+                    "translate": "pl.item.lore.te2b"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:quartz",
+          "weight": 5,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:te3\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.te3"
+                },
+                "minecraft:enchantments": {
+                  "minecraft:protection": 1
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.te3a"
+                  },
+                  {
+                    "translate": "pl.item.lore.te3b"
+                  }
+                ],
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:enchantments"
+                  ],
+                  "hide_tooltip": false
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:nether_star",
+          "weight": 10,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:relive_stone\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.relifestone"
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:magma_cream",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:earth\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.earth"
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "condition": {
+            "terms": [
+              {
+                "predicate": {
+                  "is_magic": true
+                },
+                "type": "minecraft:damage_source_properties"
+              },
+              {
+                "entity": "attacker",
+                "scores": {
+                  "job": 2
+                },
+                "type": "minecraft:entity_scores"
+              }
+            ],
+            "type": "minecraft:any_of"
+          }
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "magma_cream",
+          "weight": 5,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:earth\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.earth"
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 1,
+                "min": 1
+              },
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:gold_nugget",
+          "weight": 5,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:copper_cash\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.copper"
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ]
+        }
+      ],
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "chance": 0.5,
+            "type": "minecraft:random_chance"
+          },
+          {
+            "entity": "attacker",
+            "predicate": {
+              "minecraft:equipment": {
+                "head": {
+                  "predicates": {
+                    "minecraft:custom_data": "{id:\"panling:honor_head\",enchanted:6}"
+                  }
+                }
+              }
+            },
+            "type": "minecraft:entity_properties"
+          }
+        ]
+      }
+    }
+  ]
+}

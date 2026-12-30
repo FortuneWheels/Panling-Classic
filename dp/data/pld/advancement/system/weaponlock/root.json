@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "move_weapon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "pld:weapon"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "pld:system/weaponlock/check"
+  }
+}

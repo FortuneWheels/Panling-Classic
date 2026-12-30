@@ -1,0 +1,6 @@
+tellraw @a[x=2834,y=31,z=-849,distance=..21] {"translate":"pl.info.instance3_0.boss4_skill.add2"}
+tellraw @a[x=2834,y=31,z=-849,distance=..21] {"translate":"pl.info.instance3_0.boss_skill4_2"}
+tellraw @a[x=2834,y=31,z=-849,distance=..21] {"translate":"pl.info.instance3_0.boss4_tip"}
+summon minecraft:zombie ~ ~ ~ {CanPickUpLoot:0b,CustomName:{translate:"pl.monster.instance3_0.boss2"},CustomNameVisible:1b,DeathLootTable:"pld:empty",Health:600.0f,PersistenceRequired:1,Silent:1,Tags:["panling","undead","monster","in30_boss2","classic_armor_resist_20","classic_enchant_resist_20"],Team:"monster",attributes:[{base:600d,id:"minecraft:max_health"},{base:0.1d,id:"minecraft:movement_speed"},{base:10d,id:"minecraft:attack_damage"},{base:100d,id:"minecraft:follow_range"},{base:1d,id:"minecraft:knockback_resistance"}],drop_chances:{feet:0f,legs:0f,chest:0f,head:0f,mainhand:0.0,offhand:0.0},equipment:{chest:{components:{"minecraft:unbreakable":{}},count:1,id:"minecraft:chainmail_chestplate"},feet:{components:{"minecraft:unbreakable":{}},count:1,id:"minecraft:chainmail_boots"},head:{count:1,id:"minecraft:jack_o_lantern"},legs:{components:{"minecraft:unbreakable":{}},count:1,id:"minecraft:chainmail_leggings"},mainhand:{components:{"minecraft:unbreakable":{}},count:1,id:"minecraft:golden_axe"}}}
+#设置技能冷却
+scoreboard players set #system in3_add2_skillt 100

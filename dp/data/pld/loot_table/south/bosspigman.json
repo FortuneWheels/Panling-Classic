@@ -1,0 +1,77 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "pld:monster/husk"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "pld:south/bossrareitem"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:orange_dye",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:te1\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.te1"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.te1a"
+                  },
+                  {
+                    "translate": "pl.item.lore.te1b"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 4,
+                "min": 2
+              },
+              "type": "minecraft:set_count"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "pld:relife_stone",
+          "modifier": [
+            {
+              "count": {
+                "max": 3,
+                "min": 1,
+                "type": "uniform"
+              },
+              "type": "minecraft:set_count"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

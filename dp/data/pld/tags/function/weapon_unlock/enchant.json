@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "pld:system/weaponlock/unlock/weapon/enchant/1",
+    "pld:system/weaponlock/unlock/weapon/enchant/2",
+    "pld:system/weaponlock/unlock/weapon/enchant/3",
+    "pld:system/weaponlock/unlock/weapon/enchant/4"
+  ]
+}

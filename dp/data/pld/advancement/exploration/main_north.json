@@ -1,0 +1,30 @@
+{
+  "parent": "pld:exploration/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:written_book"
+    },
+    "title": {
+      "translate": "pl.adv.main_north.title"
+    },
+    "description": {
+      "translate": "pl.adv.main_north.description"
+    },
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "north_main": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:written_book"
+          ],
+          "predicates": {
+            "minecraft:custom_data": "{id:\"panling:book_northm3\"}"
+          }
+        }
+      }
+    }
+  }
+}

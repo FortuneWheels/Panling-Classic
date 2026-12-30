@@ -1,0 +1,184 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bone",
+          "weight": 3,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:wood\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.wood"
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:string",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:water\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.water"
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "condition": {
+            "entity": "this",
+            "predicate": {
+              "minecraft:flags": {
+                "is_on_fire": false
+              }
+            },
+            "type": "minecraft:entity_properties"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:blaze_rod",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:fire\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.fire"
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "condition": {
+            "entity": "this",
+            "predicate": {
+              "minecraft:flags": {
+                "is_on_fire": true
+              }
+            },
+            "type": "minecraft:entity_properties"
+          }
+        }
+      ],
+      "condition": {
+        "chance": 0.75,
+        "type": "minecraft:random_chance"
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "name": "minecraft:iron_ingot",
+          "type": "minecraft:item",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:silver_ticket\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.silver"
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ],
+      "condition": {
+        "chance": 0.01,
+        "type": "minecraft:random_chance"
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:spider_eye",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:spider_eye\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.spidereye"
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ],
+      "condition": {
+        "chance": 0.5,
+        "type": "minecraft:random_chance"
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:nether_star",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:relive_stone\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.relifestone"
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ],
+      "condition": {
+        "chance": 0.01,
+        "type": "minecraft:random_chance"
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "pld:east/job2"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "pld:east/honor_head_enchant6"
+        }
+      ]
+    }
+  ]
+}

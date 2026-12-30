@@ -1,0 +1,77 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 75
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 25,
+          "name": "minecraft:orange_dye",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:te2\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.te2"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.te2a"
+                  },
+                  {
+                    "translate": "pl.item.lore.te2b"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 2,
+                "min": 1
+              },
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:quartz",
+          "weight": 5,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:te3\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.te3"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.te3a"
+                  },
+                  {
+                    "translate": "pl.item.lore.te3b"
+                  }
+                ],
+                "minecraft:enchantment_glint_override": true,
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:attribute_modifiers",
+                    "minecraft:unbreakable",
+                    "minecraft:enchantments"
+                  ]
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

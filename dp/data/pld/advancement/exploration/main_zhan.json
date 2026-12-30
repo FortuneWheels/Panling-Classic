@@ -1,0 +1,20 @@
+{
+  "parent": "pld:exploration/race_zhan",
+  "display": {
+    "icon": {
+      "id": "minecraft:written_book"
+    },
+    "title": {
+      "translate": "pl.adv.zhan_main.title"
+    },
+    "description": {
+      "translate": "pl.adv.zhan_main.description"
+    },
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "impossibe": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

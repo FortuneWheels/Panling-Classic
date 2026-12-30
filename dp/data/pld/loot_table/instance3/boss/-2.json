@@ -1,0 +1,162 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:emerald",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:metal\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.metal"
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 3,
+                "min": 0
+              },
+              "type": "minecraft:set_count"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "name": "minecraft:iron_ingot",
+          "type": "minecraft:item",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:silver_ticket\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.silver"
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 119
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "name": "minecraft:potato",
+          "type": "minecraft:item",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.yy41"
+                },
+                "minecraft:custom_data": "{id:\"panling:yy41\"}"
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 119
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "name": "minecraft:glistering_melon_slice",
+          "type": "minecraft:item",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.yy40"
+                },
+                "minecraft:custom_data": "{id:\"panling:yy40\"}"
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 119
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "name": "minecraft:orange_dye",
+          "type": "minecraft:item",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:enchantment_glint_override": true,
+                "minecraft:custom_data": "{id:\"panling:instance3_0_material\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.instance3_0_material"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.instance3_0_materiala"
+                  },
+                  {
+                    "translate": "pl.item.lore.instance3_0_materialb"
+                  }
+                ],
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:attribute_modifiers",
+                    "minecraft:unbreakable",
+                    "minecraft:enchantments"
+                  ]
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 2,
+                "min": 2
+              },
+              "type": "minecraft:set_count"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "pld:monster/job2/metal"
+        }
+      ]
+    }
+  ]
+}

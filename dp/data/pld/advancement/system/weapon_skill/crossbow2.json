@@ -1,0 +1,47 @@
+{
+  "criteria": {
+    "arrow": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "direct_entity": {
+            "minecraft:entity_type": "minecraft:arrow"
+          }
+        },
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:nbt": "{Tags:[\"monster\"]}"
+          }
+        },
+        "player": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "entity": "this",
+              "scores": {
+                "weapon_rare": 2,
+                "weapon_branch": 1,
+                "job": 1
+              },
+              "type": "minecraft:entity_scores"
+            },
+            {
+              "entity": "this",
+              "predicate": {
+                "minecraft:flags": {
+                  "is_sneaking": true
+                }
+              },
+              "type": "minecraft:entity_properties"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "pld:system/archer_damage/weapon_skill/crossbow2/check"
+  }
+}

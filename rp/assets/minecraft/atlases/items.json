@@ -1,0 +1,14 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:directory",
+      "source": "wupin",
+      "prefix": "wupin/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "gui",
+      "prefix": "gui/"
+    }
+  ]
+}

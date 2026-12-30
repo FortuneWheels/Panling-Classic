@@ -1,0 +1,7 @@
+{
+  "entity": "this",
+  "scores": {
+    "monster_id": 1
+  },
+  "type": "minecraft:entity_scores"
+}

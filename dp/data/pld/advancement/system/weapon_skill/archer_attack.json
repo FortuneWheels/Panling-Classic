@@ -1,0 +1,31 @@
+{
+  "criteria": {
+    "test": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "type": {
+            "tags": [
+              {
+                "id": "#minecraft:is_projectile",
+                "expected": false
+              }
+            ]
+          }
+        },
+        "player": {
+          "entity": "this",
+          "scores": {
+            "job": 1,
+            "weapon_rare": 4,
+            "weapon_branch": 0
+          },
+          "type": "minecraft:entity_scores"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "pld:system/archer_damage/weapon_skill/bow4/sneak_hit_check/attck_check"
+  }
+}

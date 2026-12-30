@@ -1,0 +1,92 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:firework_rocket",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:can_place_on": [
+                  {
+                    "blocks": "#minecraft:all"
+                  }
+                ],
+                "minecraft:custom_data": "{id:\"panling:firework_xian\"}",
+                "minecraft:custom_name": [
+                  {
+                    "translate": "pl.item.name.firework_xian"
+                  }
+                ],
+                "minecraft:enchantments": {},
+                "minecraft:fireworks": {
+                  "explosions": [
+                    {
+                      "colors": [
+                        14361855
+                      ],
+                      "fade_colors": [
+                        16777215
+                      ],
+                      "has_trail": false,
+                      "has_twinkle": false,
+                      "shape": "large_ball"
+                    },
+                    {
+                      "colors": [
+                        9499135
+                      ],
+                      "has_trail": true,
+                      "has_twinkle": false,
+                      "shape": "star"
+                    },
+                    {
+                      "colors": [
+                        16776960
+                      ],
+                      "fade_colors": [
+                        16777215
+                      ],
+                      "has_trail": true,
+                      "has_twinkle": false,
+                      "shape": "small_ball"
+                    }
+                  ],
+                  "flight_duration": 1
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.firework_xiana"
+                  },
+                  {
+                    "translate": "pl.item.lore.firework_xianb"
+                  },
+                  {
+                    "translate": ""
+                  },
+                  {
+                    "translate": "pl.item.lore.firework1"
+                  },
+                  {
+                    "translate": "pl.item.lore.firework2"
+                  }
+                ],
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:fireworks",
+                    "minecraft:enchantments",
+                    "minecraft:can_place_on"
+                  ],
+                  "hide_tooltip": false
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

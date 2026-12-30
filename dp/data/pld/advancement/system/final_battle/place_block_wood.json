@@ -1,0 +1,41 @@
+{
+  "criteria": {
+    "place_block": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:location_check",
+              "predicate": {
+                "_comment": "核心位置：-387 167 -1363",
+                "position": {
+                  "x": {
+                    "max": -377,
+                    "min": -397
+                  },
+                  "y": {
+                    "max": 178,
+                    "min": 165
+                  },
+                  "z": {
+                    "max": -1353,
+                    "min": -1373
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:match_block",
+              "blocks": "minecraft:diamond_block"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "pld:instances/ture_pangu/stage/2/block/block_placed"
+  }
+}

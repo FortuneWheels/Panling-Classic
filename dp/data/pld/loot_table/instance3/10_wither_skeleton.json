@@ -1,0 +1,42 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cyan_dye",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:instance3_1\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.instance3_1"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.instance3_1a"
+                  },
+                  {
+                    "translate": "pl.item.lore.instance3_1b"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "pld:monster/wither_skeleton"
+        }
+      ]
+    }
+  ]
+}

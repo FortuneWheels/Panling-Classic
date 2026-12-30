@@ -1,0 +1,4 @@
+tellraw @s {"translate":"pl.info.test_shen.sea_finish"}
+scoreboard players set @s shen_test_sea 1
+scoreboard players set @s test_effectlock 0
+tp @s 2874 26 337 -90 ~

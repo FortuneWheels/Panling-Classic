@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "pld:system/weaponlock/unlock/weapon/1/bow1/check",
+    "pld:system/weaponlock/unlock/weapon/1/bow2/check",
+    "pld:system/weaponlock/unlock/weapon/1/bow3/check",
+    "pld:system/weaponlock/unlock/weapon/1/bow4/check",
+    "pld:system/weaponlock/unlock/weapon/1/bow5/check",
+    "pld:system/weaponlock/unlock/weapon/1/bow6/check",
+    "pld:system/weaponlock/unlock/weapon/1/crossbow2/check",
+    "pld:system/weaponlock/unlock/weapon/1/crossbow3/check",
+    "pld:system/weaponlock/unlock/weapon/1/crossbow4/check",
+    "pld:system/weaponlock/unlock/weapon/1/crossbow5/check"
+  ]
+}

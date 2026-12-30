@@ -1,0 +1,3 @@
+execute if entity @s[nbt={Item:{components:{"minecraft:custom_data":{id:"panling:enchant_stone"}}}}] run data merge entity @s {CustomName:{"translate":"pl.item.name.enchant_stone3"}}
+execute if entity @s[nbt={Item:{components:{"minecraft:custom_data":{id:"panling:enchant_stone"}}}}] run loot give @p[tag=classic_gold_owner] loot pld:chests/goldchests/enchant_stone
+execute if entity @s[nbt={Item:{components:{"minecraft:custom_data":{id:"panling:enchant_stone"}}}}] run tellraw @p[tag=classic_gold_owner] {"text":"","extra":[{"translate":"pl.info.goldchest_open"},{"translate":"pl.item.name.enchant_stone3"}]}

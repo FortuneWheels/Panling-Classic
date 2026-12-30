@@ -1,0 +1,11 @@
+attribute @s attack_damage modifier remove minecraft:00000011-0005-0005-0005-000000000001
+attribute @s attack_damage modifier remove minecraft:00000011-0005-0005-0005-000000000002
+attribute @s attack_damage modifier remove minecraft:00000011-0005-0005-0005-000000000003
+attribute @s attack_damage modifier remove minecraft:00000011-0005-0005-0005-000000000004
+attribute @s attack_damage modifier remove minecraft:00000011-0005-0005-0005-000000000005
+attribute @s attack_damage modifier remove minecraft:00000011-0005-0005-0005-000000000006
+attribute @s attack_damage modifier remove minecraft:00000011-0005-0005-0005-000000000007
+attribute @s attack_damage modifier remove minecraft:00000011-0005-0005-0005-000000000008
+attribute @s attack_damage modifier remove minecraft:00000011-0005-0005-0005-000000000009
+attribute @s attack_damage modifier remove minecraft:00000011-0005-0005-0005-000000000010
+scoreboard players set @s weapon_skill_sword6_lvl 0

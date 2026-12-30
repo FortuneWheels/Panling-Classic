@@ -1,0 +1,2 @@
+clear @s carrot_on_a_stick[minecraft:custom_data~{id:"panling:shen_test_bless"}]
+give @s minecraft:totem_of_undying[minecraft:custom_data={id:"panling:shen_test_bless"},minecraft:custom_name={translate:"pl.item.name.shen_test_bless"},minecraft:enchantments={"minecraft:protection":1},minecraft:lore=[{translate:"pl.item.lore.shen_test_blessa"},{translate:"pl.item.lore.shen_test_blessb"},{translate:"pl.item.lore.shen_test_blessc"},{translate:"pl.item.lore.shen_test_blessd"}],minecraft:tooltip_display={hidden_components:["minecraft:enchantments"],hide_tooltip:0b}]

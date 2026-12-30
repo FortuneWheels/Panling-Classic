@@ -1,0 +1,64 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:ghast_tear",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:bird_tear\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.bird_tear"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.bird_teara"
+                  },
+                  {
+                    "translate": "pl.item.lore.bird_tearb"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ],
+      "condition": {
+        "chance": 0.5,
+        "type": "minecraft:random_chance"
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:blaze_rod",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:fire\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.fire"
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 2,
+                "min": 0
+              },
+              "type": "minecraft:set_count"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

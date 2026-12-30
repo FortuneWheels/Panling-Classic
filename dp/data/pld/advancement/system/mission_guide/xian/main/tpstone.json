@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "ren_main_4": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:written_book"
+          ],
+          "predicates": {
+            "minecraft:custom_data": "{id:\"panling:book_xm8\"}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "pld:adv/system/mission_guide/xian/main/tpstone"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "minecraft:string",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:water\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.water"
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "minecraft:magma_cream",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:earth\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.earth"
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ]
+        }
+      ],
+      "condition": {
+        "chance": 0.75,
+        "type": "minecraft:random_chance"
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "minecraft:spider_eye",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:spider_eye\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.spidereye"
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ]
+        }
+      ],
+      "condition": {
+        "chance": 0.5,
+        "type": "minecraft:random_chance"
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "name": "minecraft:iron_ingot",
+          "type": "minecraft:item",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:silver_ticket\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.silver"
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ],
+      "condition": {
+        "chance": 0.02,
+        "type": "minecraft:random_chance"
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:nether_star",
+          "weight": 30,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:relive_stone\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.relifestone"
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ],
+      "condition": {
+        "chance": 0.02,
+        "type": "minecraft:random_chance"
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "pld:north/job2"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "pld:north/honor_head_enchant6"
+        }
+      ]
+    }
+  ]
+}

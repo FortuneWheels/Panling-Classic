@@ -1,0 +1,3 @@
+execute if block ~ 255 ~ chest{Items:[{Slot:0b,components:{"minecraft:custom_data":{enchant_id:3,enchant_lvl:1}}}]} run data modify block ~ 255 ~ Items[0].components."minecraft:enchantments" set value {projectile_protection:1}
+execute if block ~ 255 ~ chest{Items:[{Slot:0b,components:{"minecraft:custom_data":{enchant_id:3,enchant_lvl:2}}}]} run data modify block ~ 255 ~ Items[0].components."minecraft:enchantments" set value {projectile_protection:2}
+execute if block ~ 255 ~ chest{Items:[{Slot:0b,components:{"minecraft:custom_data":{enchant_id:3,enchant_lvl:3}}}]} run data modify block ~ 255 ~ Items[0].components."minecraft:enchantments" set value {projectile_protection:3}

@@ -1,0 +1,43 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:wooden_sword"
+    },
+    "title": {
+      "translate": "pl.adv.sword1.title"
+    },
+    "description": {
+      "translate": "pl.adv.sword1.description"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "pld:experience/job/0/base",
+  "criteria": {
+    "sword0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:carrot_on_a_stick"
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{id:\"panling:sword1\"}"
+            }
+          }
+        ],
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "pld:experience/job/0/base": true
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

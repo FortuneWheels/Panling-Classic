@@ -1,0 +1,64 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:magma_cream",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:earth\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.earth"
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:emerald",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:metal\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.metal"
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bone",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:wood\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.wood"
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

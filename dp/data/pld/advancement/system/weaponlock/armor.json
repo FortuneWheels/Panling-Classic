@@ -1,0 +1,18 @@
+{
+  "parent": "pld:system/weaponlock/root",
+  "criteria": {
+    "move_weapon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "pld:armor"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "pld:system/armorlock/check"
+  }
+}

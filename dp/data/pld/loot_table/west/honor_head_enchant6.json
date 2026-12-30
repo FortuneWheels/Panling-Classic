@@ -1,0 +1,77 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "minecraft:emerald",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:metal\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.metal"
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:gold_nugget",
+          "weight": 4,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:copper_cash\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.copper"
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "weight": 1,
+          "value": "pld:west/rareitem"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "chance": 0.5,
+            "type": "minecraft:random_chance"
+          },
+          {
+            "entity": "attacker",
+            "predicate": {
+              "minecraft:equipment": {
+                "head": {
+                  "predicates": {
+                    "minecraft:custom_data": "{id:\"panling:honor_head\",enchanted:6}"
+                  }
+                }
+              }
+            },
+            "type": "minecraft:entity_properties"
+          }
+        ]
+      }
+    }
+  ]
+}

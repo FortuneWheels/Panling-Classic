@@ -1,0 +1,31 @@
+{
+  "parent": "pld:mission/shen/main/main8",
+  "display": {
+    "icon": {
+      "id": "minecraft:written_book"
+    },
+    "title": {
+      "translate": "pl.adv.shen_main9.title"
+    },
+    "description": {
+      "translate": "pl.adv.shen_main9.description"
+    },
+    "announce_to_chat": false,
+    "frame": "goal"
+  },
+  "criteria": {
+    "shen_main_1": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:written_book"
+          ],
+          "predicates": {
+            "minecraft:custom_data": "{id:\"panling:book_sm9\"}"
+          }
+        }
+      }
+    }
+  }
+}

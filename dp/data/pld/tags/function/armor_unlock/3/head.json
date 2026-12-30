@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "pld:system/armorlock/unlock/armor/3/head/1/check",
+    "pld:system/armorlock/unlock/armor/3/head/61/check",
+    "pld:system/armorlock/unlock/armor/3/head/4e/check",
+    "pld:system/armorlock/unlock/armor/3/head/5e/check"
+  ]
+}

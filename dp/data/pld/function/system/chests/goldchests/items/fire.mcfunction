@@ -1,0 +1,3 @@
+execute if entity @s[nbt={Item:{components:{"minecraft:custom_data":{id:"panling:fire"}}}}] run data merge entity @s {CustomName:{"translate":"pl.item.name.fire"}}
+execute if entity @s[nbt={Item:{components:{"minecraft:custom_data":{id:"panling:fire"}}}}] run give @p[tag=classic_gold_owner] minecraft:blaze_rod[minecraft:custom_data={id:"panling:fire"},minecraft:custom_name={translate:"pl.item.name.fire"}] 50
+execute if entity @s[nbt={Item:{components:{"minecraft:custom_data":{id:"panling:fire"}}}}] run tellraw @p[tag=classic_gold_owner] {"text":"","extra":[{"translate":"pl.info.goldchest_open"},{"translate":"pl.item.name.fire"},{"text":" ×50","color":"white"}]}

@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:wooden_pickaxe",
+      "components": {
+        "minecraft:custom_model_data": {
+          "floats": [
+            1.0
+          ]
+        }
+      }
+    },
+    "title": {
+      "translate": "pl.adv.bow5.title"
+    },
+    "description": {
+      "translate": "pl.adv.bow5.description"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "pld:experience/job/1/bow4",
+  "criteria": {
+    "sword0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:wooden_pickaxe"
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{id:\"panling:bow5\"}"
+            }
+          }
+        ],
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "pld:experience/job/1/base": true
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

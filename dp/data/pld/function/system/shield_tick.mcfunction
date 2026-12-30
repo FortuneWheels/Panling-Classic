@@ -1,0 +1,7 @@
+execute as @a[scores={job=0}] store success score @s success run clear @s brown_dye[minecraft:custom_data~{acts:0}]
+execute as @a[scores={job=0,success=1}] run give @s shield[minecraft:custom_data={acts:1,id:"panling:shield"},minecraft:custom_name={translate:"pl.item.name.shield"},minecraft:enchantments={"minecraft:protection":1},minecraft:lore=[{translate:"pl.lore.rare4"},{translate:"pl.lore.limit0"},{translate:"pl.item.lore.shielda"},{translate:"pl.item.lore.shieldb"},{translate:"pl.item.lore.shieldc"},{translate:"pl.item.lore.shieldd"}],minecraft:tooltip_display={hidden_components:["minecraft:enchantments","minecraft:unbreakable"],hide_tooltip:0b},minecraft:unbreakable={}]
+scoreboard players set @a[scores={job=0,success=1}] success 0
+execute as @a[scores={job=1..}] store success score @s success run clear @s shield[minecraft:custom_data~{acts:1}]
+execute as @a[scores={job=1..,success=1}] run give @s brown_dye[minecraft:custom_data={acts:0,id:"panling:shield"},minecraft:custom_name={translate:"pl.item.name.shield"},minecraft:enchantments={"minecraft:protection":1},minecraft:lore=[{translate:"pl.lore.rare4"},{translate:"pl.lore.limit0"},{translate:"pl.item.lore.shielda"},{translate:"pl.item.lore.shieldb"},{translate:"pl.item.lore.shieldc"},{translate:"pl.item.lore.shieldd"},{translate:"pl.item.lore.shielde"}],minecraft:tooltip_display={hidden_components:["minecraft:enchantments"],hide_tooltip:0b}]
+tellraw @a[scores={job=1..,success=1}] {"translate":"pl.item.lore.shielde"}
+scoreboard players set @a[scores={job=1..,success=1}] success 0

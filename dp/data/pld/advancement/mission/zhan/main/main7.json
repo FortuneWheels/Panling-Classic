@@ -1,0 +1,31 @@
+{
+  "parent": "pld:mission/zhan/main/main6",
+  "display": {
+    "icon": {
+      "id": "minecraft:written_book"
+    },
+    "title": {
+      "translate": "pl.adv.zhan_main7.title"
+    },
+    "description": {
+      "translate": "pl.adv.zhan_main7.description"
+    },
+    "announce_to_chat": false,
+    "frame": "goal"
+  },
+  "criteria": {
+    "zhan_main_7": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:written_book"
+          ],
+          "predicates": {
+            "minecraft:custom_data": "{id:\"panling:book_zm7\"}"
+          }
+        }
+      }
+    }
+  }
+}

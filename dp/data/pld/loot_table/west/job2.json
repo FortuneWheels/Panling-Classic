@@ -1,0 +1,47 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:emerald",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:metal\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.metal"
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ],
+          "condition": {
+            "terms": [
+              {
+                "predicate": {
+                  "is_magic": true
+                },
+                "type": "minecraft:damage_source_properties"
+              },
+              {
+                "entity": "attacker",
+                "scores": {
+                  "job": 2
+                },
+                "type": "minecraft:entity_scores"
+              }
+            ],
+            "type": "minecraft:any_of"
+          }
+        }
+      ]
+    }
+  ]
+}

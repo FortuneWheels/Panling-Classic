@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:magma_cream",
+          "modifier": [
+            {
+              "count": {
+                "type": "minecraft:uniform",
+                "min": -2.0,
+                "max": 1.0
+              },
+              "type": "minecraft:set_count"
+            },
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:earth\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.earth"
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

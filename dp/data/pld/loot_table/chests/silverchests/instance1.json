@@ -1,0 +1,70 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "weight": 30,
+          "name": "minecraft:potato",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{chest:2,id:\"panling:yy41\",instance:1}"
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 5,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 30,
+          "name": "minecraft:glistering_melon_slice",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{chest:2,id:\"panling:yy40\",instance:1}"
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 5,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 10,
+          "name": "minecraft:yellow_dye",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{chest:2,id:\"panling:goldkey\",instance:1}"
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 30,
+          "name": "minecraft:light_gray_dye",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{chest:2,id:\"panling:enchant_stonepart\",instance:1}"
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

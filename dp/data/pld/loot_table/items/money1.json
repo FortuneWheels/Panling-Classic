@@ -1,0 +1,40 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:brick",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:money1\"}",
+                "minecraft:custom_model_data": {
+                  "floats": [
+                    2.0
+                  ]
+                },
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.money1"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.money1a"
+                  },
+                  {
+                    "translate": "pl.item.lore.money1b"
+                  },
+                  {
+                    "translate": "pl.item.lore.money1c"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

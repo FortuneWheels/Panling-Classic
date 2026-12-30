@@ -1,0 +1,32 @@
+{
+  "criteria": {
+    "place_block": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:location_check",
+              "predicate": {
+                "_comment": "核心位置：-303 152 -1474",
+                "position": {
+                  "x": -303,
+                  "y": 152,
+                  "z": -1474
+                }
+              }
+            },
+            {
+              "type": "minecraft:match_block",
+              "blocks": "minecraft:yellow_stained_glass"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "pld:instances/ture_pangu/stage/1/block/core_placed"
+  }
+}

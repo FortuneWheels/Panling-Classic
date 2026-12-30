@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "test": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "player": {
+          "entity": "this",
+          "scores": {
+            "job": 0
+          },
+          "type": "minecraft:entity_scores"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "pld:system/warrior_attack/check"
+  }
+}

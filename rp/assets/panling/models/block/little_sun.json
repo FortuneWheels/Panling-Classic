@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "panling:block/little_sun/up",
+    "down": "panling:block/little_sun/down",
+    "north": "panling:block/little_sun/norths",
+    "south": "panling:block/little_sun/south",
+    "west": "panling:block/little_sun/west",
+    "east": "panling:block/little_sun/east",
+    "particle": "panling:block/little_sun/south"
+  }
+}

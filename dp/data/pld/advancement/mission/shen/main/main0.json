@@ -1,0 +1,34 @@
+{
+  "parent": "pld:mission/shen/main/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:paper"
+    },
+    "title": {
+      "translate": "pl.adv.shen_main0.title"
+    },
+    "description": {
+      "translate": "pl.adv.shen_main0.description"
+    },
+    "announce_to_chat": false,
+    "frame": "goal"
+  },
+  "criteria": {
+    "shen_main_0": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:paper"
+          ],
+          "predicates": {
+            "minecraft:custom_data": "{id:\"panling:leadingpaper0\"}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "pld:adv/mission/shen/main/main0"
+  }
+}

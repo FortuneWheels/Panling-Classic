@@ -1,0 +1,24 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:nether_star",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.relifestone"
+                },
+                "minecraft:custom_data": "{id:\"panling:relive_stone\"}"
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

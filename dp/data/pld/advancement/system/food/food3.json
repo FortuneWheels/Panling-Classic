@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "eat0": {
+      "trigger": "consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:cooked_beef"
+          ],
+          "predicates": {
+            "minecraft:custom_data": "{id:\"panling:food3\"}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "pld:system/food/food3"
+  }
+}

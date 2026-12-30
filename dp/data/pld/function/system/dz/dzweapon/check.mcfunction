@@ -1,0 +1,1 @@
+execute if block ~-3 ~-1 ~ minecraft:dispenser{Items:[{Slot:3b,id:"minecraft:phantom_membrane",count:1,components:{"minecraft:custom_data":{id:"panling:weapon_core_processed"}}}]} run function pld:system/dz/dzweapon/main

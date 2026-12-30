@@ -1,0 +1,24 @@
+#动画105
+execute if score #system instance5_skyt matches 89 run summon fireball 3141 175 -1840 {Motion:[0.5d,-2.7d,0.0d]}
+execute if score #system instance5_skyt matches 89 run summon fireball 3141 175 -1842 {Motion:[-0.3d,-2.5d,-0.6d]}
+execute if score #system instance5_skyt matches 81 run summon fireball 3141 175 -1840 {Motion:[2.0d,-3.7d,2.0d]}
+execute if score #system instance5_skyt matches 81 run summon fireball 3141 173 -1838 {Motion:[0.3d,-2.8d,1.5d]}
+execute if score #system instance5_skyt matches 81 run summon fireball 3141 175 -1837 {Motion:[-1.0d,-2.7d,-1.5d]}
+execute if score #system instance5_skyt matches 73 run summon ghast 3118 147 -1837 {CanPickUpLoot:0b,CustomName:{translate:"pl.monster.instance5.sky_bird"},CustomNameVisible:1b,DeathLootTable:"pld:instance5/sky",Health:100.0f,PersistenceRequired:1,Tags:["panling","not_undead","monster"],attributes:[{base:100d,id:"minecraft:max_health"},{base:0.2d,id:"minecraft:movement_speed"},{base:0d,id:"minecraft:attack_damage"},{base:100d,id:"minecraft:follow_range"},{base:0d,id:"minecraft:knockback_resistance"}],drop_chances:{feet:0f,legs:0f,chest:0f,head:0f,mainhand:0.0,offhand:0.0}}
+execute if score #system instance5_skyt matches 73 run summon ghast 3118 148 -1837 {CanPickUpLoot:0b,CustomName:{translate:"pl.monster.instance5.sky_bird"},CustomNameVisible:1b,DeathLootTable:"pld:instance5/sky",Health:100.0f,PersistenceRequired:1,Tags:["panling","not_undead","monster"],attributes:[{base:100d,id:"minecraft:max_health"},{base:0.2d,id:"minecraft:movement_speed"},{base:0d,id:"minecraft:attack_damage"},{base:100d,id:"minecraft:follow_range"},{base:0d,id:"minecraft:knockback_resistance"}],drop_chances:{feet:0f,legs:0f,chest:0f,head:0f,mainhand:0.0,offhand:0.0}}
+execute if score #system instance5_skyt matches 65 run summon fireball 3141 175 -1840 {Motion:[3.2d,-2.7d,-1.0d]}
+execute if score #system instance5_skyt matches 65 run summon fireball 3141 175 -1842 {Motion:[1.5d,-2.3d,-3.0d]}
+execute if score #system instance5_skyt matches 65 run summon fireball 3141 173 -1838 {Motion:[0.1d,-3.0d,2.0d]}
+execute if score #system instance5_skyt matches 49 run summon fireball 3141 173 -1838 {Motion:[0.7d,-3.0d,2.1d]}
+execute if score #system instance5_skyt matches 49 run summon fireball 3141 175 -1838 {Motion:[1.0d,-2.9d,-1.0d]}
+execute if score #system instance5_skyt matches 49 run summon fireball 3141 175 -1840 {Motion:[0.0d,-2.7d,0.0d]}
+execute if score #system instance5_skyt matches 33 run summon fireball 3141 175 -1840 {Motion:[0.5d,-2.7d,0.0d]}
+execute if score #system instance5_skyt matches 33 run summon fireball 3141 175 -1842 {Motion:[-0.3d,-2.5d,-0.6d]}
+execute if score #system instance5_skyt matches 33 run summon ghast 3118 148 -1837 {CanPickUpLoot:0b,CustomName:{translate:"pl.monster.instance5.sky_bird"},CustomNameVisible:1b,DeathLootTable:"pld:instance5/sky",Health:100.0f,PersistenceRequired:1,Tags:["panling","not_undead","monster"],attributes:[{base:100d,id:"minecraft:max_health"},{base:0.2d,id:"minecraft:movement_speed"},{base:0d,id:"minecraft:attack_damage"},{base:100d,id:"minecraft:follow_range"},{base:0d,id:"minecraft:knockback_resistance"}],drop_chances:{feet:0f,legs:0f,chest:0f,head:0f,mainhand:0.0,offhand:0.0}}
+execute if score #system instance5_skyt matches 33 run summon ghast 3118 148 -1837 {CanPickUpLoot:0b,CustomName:{translate:"pl.monster.instance5.sky_bird"},CustomNameVisible:1b,DeathLootTable:"pld:instance5/sky",Health:100.0f,PersistenceRequired:1,Tags:["panling","not_undead","monster"],attributes:[{base:100d,id:"minecraft:max_health"},{base:0.2d,id:"minecraft:movement_speed"},{base:0d,id:"minecraft:attack_damage"},{base:100d,id:"minecraft:follow_range"},{base:0d,id:"minecraft:knockback_resistance"}],drop_chances:{feet:0f,legs:0f,chest:0f,head:0f,mainhand:0.0,offhand:0.0}}
+execute if score #system instance5_skyt matches 17 run summon fireball 3141 175 -1842 {Motion:[1.5d,-2.3d,-3.0d]}
+execute if score #system instance5_skyt matches 17 run summon fireball 3141 175 -1837 {Motion:[-1.0d,-2.7d,-1.5d]}
+execute if score #system instance5_skyt matches 17 run summon fireball 3141 175 -1840 {Motion:[2.0d,-3.7d,2.0d]}
+execute if score #system instance5_skyt matches 1 run summon fireball 3141 173 -1838 {Motion:[0.1d,-3.0d,2.0d]}
+execute if score #system instance5_skyt matches 1 run summon fireball 3141 175 -1842 {Motion:[1.5d,-2.3d,-3.0d]}
+execute if score #system instance5_skyt matches 1 run summon fireball 3141 175 -1840 {Motion:[3.2d,-2.7d,-1.0d]}

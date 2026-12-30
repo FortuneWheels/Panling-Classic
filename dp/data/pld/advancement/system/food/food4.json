@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "eat0": {
+      "trigger": "consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:baked_potato"
+          ],
+          "predicates": {
+            "minecraft:custom_data": "{id:\"panling:food4\"}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "pld:system/food/food4"
+  }
+}

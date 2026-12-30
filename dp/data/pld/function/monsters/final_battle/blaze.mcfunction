@@ -1,0 +1,2 @@
+summon minecraft:blaze ~ ~ ~ {CanPickUpLoot:0b,CustomName:{translate:"pl.monster.name.final_battle.blaze"},CustomNameVisible:1b,DeathLootTable:"pld:empty",Health:50.0f,Tags:["panling","not_undead","monster"],attributes:[{base:50d,id:"minecraft:max_health"},{base:0.2d,id:"minecraft:movement_speed"},{base:0d,id:"minecraft:attack_damage"},{base:100d,id:"minecraft:follow_range"},{base:1d,id:"minecraft:knockback_resistance"}],drop_chances:{feet:0f,legs:0f,chest:0f,head:0f,mainhand:0.0,offhand:0.0}}
+kill @s

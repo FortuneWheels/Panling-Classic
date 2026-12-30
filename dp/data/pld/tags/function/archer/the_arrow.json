@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [
+    "pld:system/archer_damage/set_damage/weapon_check"
+  ]
+}

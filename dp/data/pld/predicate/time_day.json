@@ -1,0 +1,9 @@
+{
+  "value": {
+    "max": 12000,
+    "min": 0
+  },
+  "period": 24000,
+  "type": "minecraft:time_check",
+  "clock": "minecraft:overworld"
+}

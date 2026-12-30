@@ -1,0 +1,32 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:pink_dye",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:NPC_bubble\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.npcbubble"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.npcbubblea"
+                  },
+                  {
+                    "translate": "pl.item.lore.npcbubbleb"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

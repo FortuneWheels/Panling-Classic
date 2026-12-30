@@ -1,0 +1,10 @@
+execute if data entity @s Inventory[{Slot:0b,components:{"minecraft:custom_data":{act:0}}}] as @s[scores={WeaponSlot=1}] run function pld:system/weaponlock/unlock/slot/1
+execute if data entity @s Inventory[{Slot:1b,components:{"minecraft:custom_data":{act:0}}}] as @s[scores={WeaponSlot=2}] run function pld:system/weaponlock/unlock/slot/2
+execute if data entity @s Inventory[{Slot:2b,components:{"minecraft:custom_data":{act:0}}}] as @s[scores={WeaponSlot=3}] run function pld:system/weaponlock/unlock/slot/3
+execute if data entity @s Inventory[{Slot:3b,components:{"minecraft:custom_data":{act:0}}}] as @s[scores={WeaponSlot=4}] run function pld:system/weaponlock/unlock/slot/4
+execute if data entity @s Inventory[{Slot:4b,components:{"minecraft:custom_data":{act:0}}}] as @s[scores={WeaponSlot=5}] run function pld:system/weaponlock/unlock/slot/5
+execute if data entity @s Inventory[{Slot:5b,components:{"minecraft:custom_data":{act:0}}}] as @s[scores={WeaponSlot=6}] run function pld:system/weaponlock/unlock/slot/6
+execute if data entity @s Inventory[{Slot:6b,components:{"minecraft:custom_data":{act:0}}}] as @s[scores={WeaponSlot=7}] run function pld:system/weaponlock/unlock/slot/7
+execute if data entity @s Inventory[{Slot:7b,components:{"minecraft:custom_data":{act:0}}}] as @s[scores={WeaponSlot=8}] run function pld:system/weaponlock/unlock/slot/8
+execute if data entity @s Inventory[{Slot:8b,components:{"minecraft:custom_data":{act:0}}}] as @s[scores={WeaponSlot=9}] run function pld:system/weaponlock/unlock/slot/9
+execute if data entity @s equipment.offhand{components:{"minecraft:custom_data":{act:0}}} as @s[scores={WeaponSlot=-1}] run function pld:system/weaponlock/unlock/slot/-1

@@ -1,0 +1,2 @@
+execute if block ~ 255 ~ chest{Items:[{Slot:0b,components:{"minecraft:custom_data":{id:"panling:helmet22"}}}]} run scoreboard players set @s success 1
+execute if block ~ 255 ~ chest{Items:[{Slot:0b,components:{"minecraft:custom_data":{id:"panling:helmet22"}}}]} run function pld:system/armorlock/unlock/armor/2/head/2/main

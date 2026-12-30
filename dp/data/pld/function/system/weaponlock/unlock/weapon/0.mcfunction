@@ -1,0 +1,2 @@
+execute if block ~ 255 ~ chest{Items:[{components:{"minecraft:custom_data":{act:1,modify:1}}}]} run data modify block ~ 255 ~ Items[{components:{"minecraft:custom_data":{act:1,modify:1}}}].components."minecraft:attribute_modifiers" set value [{amount:0,id:"minecraft:00000005-0000-0005-0000-000500000006",operation:"add_value",slot:"mainhand",type:"minecraft:attack_damage"}]
+function #pld:weapon_unlock/0

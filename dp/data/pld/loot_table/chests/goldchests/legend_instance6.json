@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "_comment": "金宝箱产物-太初神甲",
+          "weight": 1,
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_chestplate",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:enchantment_glint_override": true,
+                "minecraft:custom_data": "{chest:3,id:\"panling:chestplate6\",instance:6}"
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

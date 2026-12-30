@@ -1,0 +1,58 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "minecraft:poisonous_potato",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{chest:1,id:\"panling:yy2\",instance:1}"
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 2,
+          "name": "minecraft:light_blue_dye",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{chest:1,id:\"panling:silverkey\",instance:1}"
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "weight": 4,
+          "value": "pld:chests/copperchests/element"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "minecraft:light_gray_dye",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{chest:1,id:\"panling:enchant_stonepart\",instance:1}"
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+execute if entity @s[scores={gold_chest=1..},nbt={SelectedItem:{components:{"minecraft:custom_data":{id:"panling:goldkey"}}}},x=2783,y=79,z=-409,distance=..5] positioned 2783 79 -409 run function pld:system/chests/goldchests/instance1/loot

@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "pos_renmain0": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "predicate": {
+            "position": {
+              "x": {
+                "max": 1690,
+                "min": 1689
+              },
+              "y": {
+                "max": 145,
+                "min": 143
+              },
+              "z": {
+                "max": 110,
+                "min": 108
+              }
+            }
+          },
+          "type": "minecraft:location_check"
+        }
+      }
+    }
+  }
+}

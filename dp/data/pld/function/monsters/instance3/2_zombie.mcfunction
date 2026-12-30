@@ -1,0 +1,3 @@
+execute store result score @s monster_count run execute if entity @e[tag=panling,tag=monster,distance=..20]
+execute if score @s monster_count matches ..9 run summon minecraft:zombie ~ ~ ~ {CanPickUpLoot:0b,CustomName:{translate:"pl.monster.instance3.zombie"},CustomNameVisible:1b,DeathLootTable:"pld:monster/zombie",Health:20.0f,Tags:["panling","undead","monster","classic_armor_resist_10","classic_enchant_resist_0"],attributes:[{base:20,id:"minecraft:max_health"},{base:15d,id:"minecraft:follow_range"},{base:0.1d,id:"minecraft:movement_speed"},{base:2d,id:"minecraft:attack_damage"},{base:0d,id:"minecraft:knockback_resistance"}],drop_chances:{feet:0f,legs:0f,chest:0f,head:0f,mainhand:0.0,offhand:0.0}}
+kill @s

@@ -1,0 +1,5 @@
+tellraw @s {"translate":"pl.info.instance4.reward"}
+give @s minecraft:orange_dye[minecraft:custom_data={id:"panling:instance4_collection"},minecraft:custom_name={translate:"pl.item.name.instance4_collection"},minecraft:enchantments={"minecraft:protection":1},minecraft:lore=[{translate:"pl.item.lore.instance4_collectiona"},{translate:"pl.item.lore.instance4_collectionb"}],minecraft:tooltip_display={hidden_components:["minecraft:enchantments"],hide_tooltip:0b}] 2
+give @s minecraft:iron_nugget[minecraft:custom_data={id:"panling:armor_core_5"},minecraft:custom_name={translate:"pl.item.name.acore5"},minecraft:enchantments={"minecraft:protection":1},minecraft:lore=[{translate:"pl.lore.rare5"},{translate:"pl.item.lore.acore5a"},{translate:"pl.item.lore.acore5b"}],minecraft:tooltip_display={hidden_components:["minecraft:enchantments"],hide_tooltip:0b}]
+give @s minecraft:string[minecraft:custom_data={id:"panling:water"},minecraft:custom_name={translate:"pl.item.name.water"}] 20
+tp @s -668.5 108 -637.5

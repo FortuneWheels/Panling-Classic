@@ -1,0 +1,92 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:firework_rocket",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:can_place_on": [
+                  {
+                    "blocks": "#minecraft:all"
+                  }
+                ],
+                "minecraft:custom_data": "{id:\"panling:firework_shen\"}",
+                "minecraft:custom_name": [
+                  {
+                    "translate": "pl.item.name.firework_shen"
+                  }
+                ],
+                "minecraft:enchantments": {},
+                "minecraft:fireworks": {
+                  "explosions": [
+                    {
+                      "colors": [
+                        16777062
+                      ],
+                      "has_trail": false,
+                      "has_twinkle": false,
+                      "shape": "large_ball"
+                    },
+                    {
+                      "colors": [
+                        65535
+                      ],
+                      "fade_colors": [
+                        16777215
+                      ],
+                      "has_trail": true,
+                      "has_twinkle": false,
+                      "shape": "small_ball"
+                    },
+                    {
+                      "colors": [
+                        16744448
+                      ],
+                      "fade_colors": [
+                        16744448
+                      ],
+                      "has_trail": true,
+                      "has_twinkle": true,
+                      "shape": "star"
+                    }
+                  ],
+                  "flight_duration": 1
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.firework_shena"
+                  },
+                  {
+                    "translate": "pl.item.lore.firework_shenb"
+                  },
+                  {
+                    "translate": ""
+                  },
+                  {
+                    "translate": "pl.item.lore.firework1"
+                  },
+                  {
+                    "translate": "pl.item.lore.firework2"
+                  }
+                ],
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:fireworks",
+                    "minecraft:enchantments",
+                    "minecraft:can_place_on"
+                  ],
+                  "hide_tooltip": false
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

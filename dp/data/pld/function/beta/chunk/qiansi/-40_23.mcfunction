@@ -1,0 +1,11 @@
+#区块强加载
+forceload add -636 369 -637 365
+#要做的事
+setblock -640 135 366 minecraft:command_block{Command:"function pld:npcs/qiansi/chat14"} replace
+kill @e[type=villager,tag=!panling]
+#区块卸载
+forceload remove -636 369 -637 365
+#记分板数值增加以及bossbar修改
+function pld:beta/chunk/count
+#链接下一个chunk
+schedule function pld:beta/chunk/qiansi/-40_26 1t

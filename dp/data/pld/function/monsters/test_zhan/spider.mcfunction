@@ -1,0 +1,3 @@
+execute store result score @s monster_count run execute if entity @e[tag=panling,tag=monster,distance=..20]
+execute if score @s monster_count matches ..9 run summon minecraft:spider ~ ~ ~ {CanPickUpLoot:0b,CustomName:{translate:"pl.monster.test_zhan.spider"},CustomNameVisible:1b,DeathLootTable:"pld:monster/spider",Health:80.0f,Tags:["panling","not_undead","monster","classic_armor_resist_20","classic_enchant_resist_10"],attributes:[{base:80.0d,id:"minecraft:max_health"},{base:0.2d,id:"minecraft:movement_speed"},{base:7d,id:"minecraft:attack_damage"},{base:20d,id:"minecraft:follow_range"},{base:1d,id:"minecraft:knockback_resistance"}],drop_chances:{feet:0f,legs:0f,chest:0f,head:0f,mainhand:0.0,offhand:0.0}}
+kill @s

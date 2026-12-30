@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "eat0": {
+      "trigger": "consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:cooked_salmon"
+          ],
+          "predicates": {
+            "minecraft:custom_data": "{id:\"panling:food0\"}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "pld:system/food/food0"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "parent": "pld:other/friends",
+  "display": {
+    "icon": {
+      "id": "minecraft:experience_bottle"
+    },
+    "title": {
+      "translate": "pl.adv.friends_30.title"
+    },
+    "description": {
+      "translate": "pl.adv.friends_30.description"
+    },
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "impossibe": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

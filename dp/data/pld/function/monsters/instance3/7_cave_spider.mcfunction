@@ -1,0 +1,3 @@
+execute store result score @s monster_count run execute if entity @e[tag=panling,tag=monster,distance=..20]
+execute if score @s monster_count matches ..9 run summon minecraft:cave_spider ~ ~ ~ {CanPickUpLoot:0b,CustomName:{translate:"pl.monster.instance3.cave_spider"},CustomNameVisible:1b,DeathLootTable:"pld:monster/cave_spider",Health:40.0f,Tags:["panling","not_undead","monster","classic_armor_resist_20","classic_enchant_resist_10"],attributes:[{base:40,id:"minecraft:max_health"},{base:0.3d,id:"minecraft:movement_speed"},{base:4d,id:"minecraft:attack_damage"},{base:15d,id:"minecraft:follow_range"},{base:0d,id:"minecraft:knockback_resistance"}],drop_chances:{feet:0f,legs:0f,chest:0f,head:0f,mainhand:0.0,offhand:0.0}}
+kill @s

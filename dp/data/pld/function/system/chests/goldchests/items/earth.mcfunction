@@ -1,0 +1,3 @@
+execute if entity @s[nbt={Item:{components:{"minecraft:custom_data":{id:"panling:earth"}}}}] run data merge entity @s {CustomName:{"translate":"pl.item.name.earth"}}
+execute if entity @s[nbt={Item:{components:{"minecraft:custom_data":{id:"panling:earth"}}}}] run give @p[tag=classic_gold_owner] minecraft:magma_cream[minecraft:custom_data={id:"panling:earth"},minecraft:custom_name={translate:"pl.item.name.earth"}] 50
+execute if entity @s[nbt={Item:{components:{"minecraft:custom_data":{id:"panling:earth"}}}}] run tellraw @p[tag=classic_gold_owner] {"text":"","extra":[{"translate":"pl.info.goldchest_open"},{"translate":"pl.item.name.earth"},{"text":" ×50","color":"white"}]}

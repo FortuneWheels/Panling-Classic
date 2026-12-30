@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:emerald",
+      "components": {
+        "minecraft:enchantments": {
+          "minecraft:protection": 1
+        }
+      }
+    },
+    "title": {
+      "translate": "pl.adv.zf2.title"
+    },
+    "description": {
+      "translate": "pl.adv.zf2.description"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "pld:experience/job/2/zf1",
+  "criteria": {
+    "impossible": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

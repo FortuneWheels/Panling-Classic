@@ -1,0 +1,2 @@
+data modify block ~ 255 ~ Items[0].components."minecraft:attribute_modifiers" set value [{amount:1,id:"minecraft:00000004-0000-0004-0000-000400000004",operation:"add_value",slot:"feet",type:"minecraft:armor"},{amount:2,id:"minecraft:00000004-0000-0004-0000-000400000004",operation:"add_value",slot:"feet",type:"minecraft:max_health"},{amount:0.2d,id:"minecraft:00000004-0000-0004-0000-000400000004",operation:"add_multiplied_base",slot:"feet",type:"minecraft:movement_speed"}]
+scoreboard players set @s armor_rare_feet 3

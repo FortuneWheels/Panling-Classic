@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "pld:monster/magma_cube"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "pld:south/rareitem",
+          "condition": {
+            "chance": 0.03,
+            "type": "minecraft:random_chance"
+          }
+        }
+      ]
+    }
+  ]
+}

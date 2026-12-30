@@ -1,0 +1,2 @@
+summon minecraft:endermite ~ ~ ~ {CanPickUpLoot:0b,CustomName:{translate:"pl.monster.name.final_battle.endermite"},CustomNameVisible:1b,DeathLootTable:"pld:empty",Health:20.0f,Tags:["panling","not_undead","monster","core_attracted"],attributes:[{base:20d,id:"minecraft:max_health"},{base:0.4d,id:"minecraft:movement_speed"},{base:5d,id:"minecraft:attack_damage"},{base:100d,id:"minecraft:follow_range"},{base:0d,id:"minecraft:knockback_resistance"}],drop_chances:{feet:0f,legs:0f,chest:0f,head:0f,mainhand:0.0,offhand:0.0}}
+kill @s

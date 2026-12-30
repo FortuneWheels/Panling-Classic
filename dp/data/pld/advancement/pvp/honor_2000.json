@@ -1,0 +1,20 @@
+{
+  "parent": "pld:pvp/honor_1000",
+  "display": {
+    "icon": {
+      "id": "minecraft:enchanted_book"
+    },
+    "title": {
+      "translate": "pl.adv.honor_2000.title"
+    },
+    "description": {
+      "translate": "pl.adv.honor_2000.description"
+    },
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "impossibe": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

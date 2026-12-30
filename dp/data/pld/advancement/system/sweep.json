@@ -1,0 +1,41 @@
+{
+  "criteria": {
+    "test": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "player": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "entity": "this",
+              "scores": {
+                "job": 0
+              },
+              "type": "minecraft:entity_scores"
+            },
+            {
+              "entity": "this",
+              "predicate": {
+                "minecraft:equipment": {
+                  "mainhand": {
+                    "items": [
+                      "minecraft:carrot_on_a_stick"
+                    ],
+                    "predicates": {
+                      "minecraft:custom_data": "{can_sweep:1}"
+                    }
+                  }
+                },
+                "minecraft:nbt": "{OnGround:1b}",
+                "minecraft:flags": {
+                  "is_sprinting": false
+                }
+              },
+              "type": "minecraft:entity_properties"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

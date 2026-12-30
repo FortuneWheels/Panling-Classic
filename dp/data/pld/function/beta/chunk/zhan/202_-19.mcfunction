@@ -1,0 +1,11 @@
+#区块强加载
+forceload add 3235 -293
+#要做的事
+setblock 3240 30 -294 minecraft:command_block{Command:"function pld:npcs/zhan/guard3"} replace
+execute as @e[type=skeleton] run function pld:system/clear_entity
+#区块卸载
+forceload remove 3235 -293
+#记分板数值增加以及bossbar修改
+function pld:beta/chunk/count
+#链接下一个chunk
+schedule function pld:beta/chunk/zhan/203_-10 1t

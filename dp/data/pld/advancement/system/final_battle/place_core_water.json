@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "place_block": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "block": "minecraft:blue_stained_glass",
+        "position": {
+          "_comment": "核心位置：-381 103 -1479",
+          "x": -381,
+          "y": 103,
+          "z": -1479
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "pld:instances/ture_pangu/stage/3/block/core_placed"
+  }
+}

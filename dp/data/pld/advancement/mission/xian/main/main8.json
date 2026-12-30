@@ -1,0 +1,31 @@
+{
+  "parent": "pld:mission/xian/main/main7",
+  "display": {
+    "icon": {
+      "id": "minecraft:written_book"
+    },
+    "title": {
+      "translate": "pl.adv.xian_main8.title"
+    },
+    "description": {
+      "translate": "pl.adv.xian_main8.description"
+    },
+    "announce_to_chat": false,
+    "frame": "goal"
+  },
+  "criteria": {
+    "xian_main_8": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:written_book"
+          ],
+          "predicates": {
+            "minecraft:custom_data": "{id:\"panling:book_xm8\"}"
+          }
+        }
+      }
+    }
+  }
+}

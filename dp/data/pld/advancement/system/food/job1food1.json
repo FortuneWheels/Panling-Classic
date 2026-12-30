@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "eat0": {
+      "trigger": "consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:cooked_rabbit"
+          ],
+          "predicates": {
+            "minecraft:custom_data": "{id:\"panling:job1food1\"}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "pld:system/food/job1food1"
+  }
+}

@@ -1,0 +1,1 @@
+execute if block ~-3 ~-1 ~ minecraft:dispenser{Items:[{Slot:0b,id:"minecraft:blue_dye",count:1,components:{"minecraft:custom_data":{id:"panling:enchant_stone"}}}]} run function pld:system/dz/enchant/main

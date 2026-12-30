@@ -1,0 +1,401 @@
+{
+  "parent": "pld:other/kill_a_mob",
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_brick"
+    },
+    "title": {
+      "translate": "pl.adv.kill_all_mobs.title"
+    },
+    "description": {
+      "translate": "pl.adv.kill_all_mobs.description"
+    },
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "east_skeleton": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "predicate": {
+            "minecraft:entity_type": "minecraft:skeleton",
+            "minecraft:nbt": "{Tags:[\"east_skeleton\"]}"
+          },
+          "entity": "this",
+          "type": "minecraft:entity_properties"
+        }
+      }
+    },
+    "east_zombie": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "predicate": {
+            "minecraft:entity_type": "minecraft:zombie",
+            "minecraft:nbt": "{Tags:[\"east_zombie\"]}"
+          },
+          "entity": "this",
+          "type": "minecraft:entity_properties"
+        }
+      }
+    },
+    "east_spider": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "predicate": {
+            "minecraft:entity_type": "minecraft:spider",
+            "minecraft:nbt": "{Tags:[\"east_spider\"]}"
+          },
+          "entity": "this",
+          "type": "minecraft:entity_properties"
+        }
+      }
+    },
+    "east_boss": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "predicate": {
+            "minecraft:entity_type": "minecraft:spider",
+            "minecraft:nbt": "{Tags:[\"east_boss\"]}"
+          },
+          "entity": "this",
+          "type": "minecraft:entity_properties"
+        }
+      }
+    },
+    "north_skeleton": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "predicate": {
+            "minecraft:entity_type": "minecraft:skeleton",
+            "minecraft:nbt": "{Tags:[\"north_skeleton\"]}"
+          },
+          "entity": "this",
+          "type": "minecraft:entity_properties"
+        }
+      }
+    },
+    "north_zombie": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "predicate": {
+            "minecraft:entity_type": "minecraft:zombie",
+            "minecraft:nbt": "{Tags:[\"north_zombie\"]}"
+          },
+          "entity": "this",
+          "type": "minecraft:entity_properties"
+        }
+      }
+    },
+    "north_spider": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "predicate": {
+            "minecraft:entity_type": "minecraft:spider",
+            "minecraft:nbt": "{Tags:[\"north_spider\"]}"
+          },
+          "entity": "this",
+          "type": "minecraft:entity_properties"
+        }
+      }
+    },
+    "north_cave_spider": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "predicate": {
+            "minecraft:entity_type": "minecraft:cave_spider",
+            "minecraft:nbt": "{Tags:[\"north_cave_spider\"]}"
+          },
+          "entity": "this",
+          "type": "minecraft:entity_properties"
+        }
+      }
+    },
+    "north_boss": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "predicate": {
+            "minecraft:entity_type": "minecraft:skeleton",
+            "minecraft:nbt": "{Tags:[\"north_boss\"]}"
+          },
+          "entity": "this",
+          "type": "minecraft:entity_properties"
+        }
+      }
+    },
+    "south_blaze": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "predicate": {
+            "minecraft:entity_type": "minecraft:blaze",
+            "minecraft:nbt": "{Tags:[\"south_blaze\"]}"
+          },
+          "entity": "this",
+          "type": "minecraft:entity_properties"
+        }
+      }
+    },
+    "south_wither_skeleton": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "predicate": {
+            "minecraft:entity_type": "minecraft:wither_skeleton",
+            "minecraft:nbt": "{Tags:[\"south_wither_skeleton\"]}"
+          },
+          "entity": "this",
+          "type": "minecraft:entity_properties"
+        }
+      }
+    },
+    "south_zombie": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "predicate": {
+            "minecraft:entity_type": "minecraft:zombie",
+            "minecraft:nbt": "{Tags:[\"south_zombie\"]}"
+          },
+          "entity": "this",
+          "type": "minecraft:entity_properties"
+        }
+      }
+    },
+    "south_skeleton": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "predicate": {
+            "minecraft:entity_type": "minecraft:skeleton",
+            "minecraft:nbt": "{Tags:[\"south_skeleton\"]}"
+          },
+          "entity": "this",
+          "type": "minecraft:entity_properties"
+        }
+      }
+    },
+    "south_magma_cube": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "predicate": {
+            "minecraft:entity_type": "minecraft:magma_cube",
+            "minecraft:nbt": "{Tags:[\"south_magma_cube\"]}"
+          },
+          "entity": "this",
+          "type": "minecraft:entity_properties"
+        }
+      }
+    },
+    "south_husk": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "predicate": {
+            "minecraft:entity_type": "minecraft:husk",
+            "minecraft:nbt": "{Tags:[\"south_husk\"]}"
+          },
+          "entity": "this",
+          "type": "minecraft:entity_properties"
+        }
+      }
+    },
+    "south_bosscube": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "predicate": {
+            "minecraft:entity_type": "minecraft:magma_cube",
+            "minecraft:nbt": "{Tags:[\"south_boss\"]}"
+          },
+          "entity": "this",
+          "type": "minecraft:entity_properties"
+        }
+      }
+    },
+    "south_bosshusk": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "predicate": {
+            "minecraft:entity_type": "minecraft:husk",
+            "minecraft:nbt": "{Tags:[\"south_boss\"]}"
+          },
+          "entity": "this",
+          "type": "minecraft:entity_properties"
+        }
+      }
+    },
+    "west_boss": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "predicate": {
+            "minecraft:entity_type": "minecraft:wither_skeleton",
+            "minecraft:nbt": "{Tags:[\"west_boss\"]}"
+          },
+          "entity": "this",
+          "type": "minecraft:entity_properties"
+        }
+      }
+    },
+    "west_zombie": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "predicate": {
+            "minecraft:entity_type": "minecraft:zombie",
+            "minecraft:nbt": "{Tags:[\"west_zombie\"]}"
+          },
+          "entity": "this",
+          "type": "minecraft:entity_properties"
+        }
+      }
+    },
+    "west_skeleton": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "predicate": {
+            "minecraft:entity_type": "minecraft:skeleton",
+            "minecraft:nbt": "{Tags:[\"west_skeleton\"]}"
+          },
+          "entity": "this",
+          "type": "minecraft:entity_properties"
+        }
+      }
+    },
+    "west_cave_spider": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "predicate": {
+            "minecraft:entity_type": "minecraft:cave_spider",
+            "minecraft:nbt": "{Tags:[\"west_cave_spider\"]}"
+          },
+          "entity": "this",
+          "type": "minecraft:entity_properties"
+        }
+      }
+    },
+    "te17_skeleton": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "predicate": {
+            "minecraft:entity_type": "minecraft:skeleton",
+            "minecraft:nbt": "{Tags:[\"te17_skeleton\"]}"
+          },
+          "entity": "this",
+          "type": "minecraft:entity_properties"
+        }
+      }
+    },
+    "te17_zombie": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "predicate": {
+            "minecraft:entity_type": "minecraft:zombie",
+            "minecraft:nbt": "{Tags:[\"te17_zombie\"]}"
+          },
+          "entity": "this",
+          "type": "minecraft:entity_properties"
+        }
+      }
+    },
+    "te17_wither_skeleton": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "predicate": {
+            "minecraft:entity_type": "minecraft:wither_skeleton",
+            "minecraft:nbt": "{Tags:[\"te17_wither_skeleton\"]}"
+          },
+          "entity": "this",
+          "type": "minecraft:entity_properties"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "east_skeleton"
+    ],
+    [
+      "east_zombie"
+    ],
+    [
+      "east_spider"
+    ],
+    [
+      "east_boss"
+    ],
+    [
+      "north_skeleton"
+    ],
+    [
+      "north_zombie"
+    ],
+    [
+      "north_spider"
+    ],
+    [
+      "north_cave_spider"
+    ],
+    [
+      "north_boss"
+    ],
+    [
+      "west_skeleton"
+    ],
+    [
+      "west_zombie"
+    ],
+    [
+      "west_cave_spider"
+    ],
+    [
+      "west_boss"
+    ],
+    [
+      "south_skeleton"
+    ],
+    [
+      "south_zombie"
+    ],
+    [
+      "south_wither_skeleton"
+    ],
+    [
+      "south_husk"
+    ],
+    [
+      "south_blaze"
+    ],
+    [
+      "south_magma_cube"
+    ],
+    [
+      "south_bosscube",
+      "south_bosshusk"
+    ],
+    [
+      "te17_zombie"
+    ],
+    [
+      "te17_skeleton"
+    ],
+    [
+      "te17_wither_skeleton"
+    ]
+  ]
+}

@@ -1,0 +1,1 @@
+data modify block ~ 255 ~ Items[0].components."minecraft:attribute_modifiers" set value [{amount:2,id:"minecraft:00000002-0000-0002-0000-000200000002",operation:"add_value",slot:"chest",type:"minecraft:armor"},{amount:8,id:"minecraft:00000002-0000-0002-0000-000200000002",operation:"add_value",slot:"chest",type:"minecraft:attack_damage"},{}]

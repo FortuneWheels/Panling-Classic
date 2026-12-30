@@ -1,0 +1,113 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:firework_rocket",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:can_place_on": [
+                  {
+                    "blocks": "#minecraft:all"
+                  }
+                ],
+                "minecraft:custom_data": "{id:\"panling:firework_all\"}",
+                "minecraft:custom_name": [
+                  {
+                    "translate": "pl.item.name.firework_all"
+                  }
+                ],
+                "minecraft:enchantments": {},
+                "minecraft:fireworks": {
+                  "explosions": [
+                    {
+                      "colors": [
+                        16711680
+                      ],
+                      "shape": "large_ball"
+                    },
+                    {
+                      "colors": [
+                        16744448
+                      ],
+                      "has_twinkle": false,
+                      "shape": "small_ball"
+                    },
+                    {
+                      "colors": [
+                        16776960
+                      ],
+                      "has_twinkle": false,
+                      "shape": "small_ball"
+                    },
+                    {
+                      "colors": [
+                        65280
+                      ],
+                      "has_twinkle": false,
+                      "shape": "small_ball"
+                    },
+                    {
+                      "colors": [
+                        128
+                      ],
+                      "has_twinkle": false,
+                      "shape": "small_ball"
+                    },
+                    {
+                      "colors": [
+                        65535
+                      ],
+                      "has_twinkle": false,
+                      "shape": "small_ball"
+                    },
+                    {
+                      "colors": [
+                        8388736
+                      ],
+                      "shape": "large_ball"
+                    }
+                  ],
+                  "flight_duration": 1
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.firework_alla"
+                  },
+                  {
+                    "translate": "pl.item.lore.firework_allb"
+                  },
+                  {
+                    "translate": ""
+                  },
+                  {
+                    "translate": "pl.item.lore.firework1"
+                  },
+                  {
+                    "translate": "pl.item.lore.firework2"
+                  }
+                ],
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:fireworks",
+                    "minecraft:enchantments",
+                    "minecraft:can_place_on"
+                  ],
+                  "hide_tooltip": false
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 64,
+              "type": "set_count"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

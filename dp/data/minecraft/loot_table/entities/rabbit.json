@@ -1,0 +1,122 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:rabbit",
+          "modifier": [
+            {
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 1,
+                "min": 1
+              },
+              "type": "minecraft:set_count"
+            },
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:rabbit\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.rabbit"
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ],
+          "condition": {
+            "predicate": {
+              "minecraft:flags": {
+                "is_on_fire": false
+              }
+            },
+            "entity": "this",
+            "type": "minecraft:entity_properties"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:cooked_rabbit",
+          "modifier": [
+            {
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 1,
+                "min": 1
+              },
+              "type": "minecraft:set_count"
+            },
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:cooked_rabbit\"}"
+              },
+              "type": "minecraft:set_components"
+            }
+          ],
+          "condition": {
+            "predicate": {
+              "minecraft:flags": {
+                "is_on_fire": true
+              }
+            },
+            "entity": "this",
+            "type": "minecraft:entity_properties"
+          }
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:rabbit_hide",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:rabbit_hide\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.rabbit_hide"
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 0,
+                "max": 1
+              },
+              "type": "minecraft:set_count"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:rabbit_foot",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:hsw\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.hsw"
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ],
+          "condition": {
+            "chance": 0.05,
+            "type": "minecraft:random_chance"
+          }
+        }
+      ]
+    }
+  ]
+}

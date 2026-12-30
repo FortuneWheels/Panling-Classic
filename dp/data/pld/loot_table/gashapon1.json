@@ -1,0 +1,463 @@
+{
+  "type": "minecraft:command",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:cookie",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:figurine_0\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.figurine_0"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.figurine_0_a"
+                  },
+                  {
+                    "translate": "pl.item.lore.figurine_0_b"
+                  },
+                  {
+                    "translate": ""
+                  },
+                  {
+                    "translate": "pl.item.lore.special_item_all"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 64,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:echo_shard",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:figurine_1\"}",
+                "minecraft:custom_model_data": {
+                  "floats": [
+                    1.0
+                  ]
+                },
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.figurines"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.figurine_1"
+                  },
+                  {
+                    "translate": ""
+                  },
+                  {
+                    "translate": "pl.item.lore.special_item_all"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:echo_shard",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:figurine_2\"}",
+                "minecraft:custom_model_data": {
+                  "floats": [
+                    2.0
+                  ]
+                },
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.figurines"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.figurine_2"
+                  },
+                  {
+                    "translate": ""
+                  },
+                  {
+                    "translate": "pl.item.lore.special_item_all"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:echo_shard",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:figurine_3\"}",
+                "minecraft:custom_model_data": {
+                  "floats": [
+                    3.0
+                  ]
+                },
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.figurines"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.figurine_3"
+                  },
+                  {
+                    "translate": ""
+                  },
+                  {
+                    "translate": "pl.item.lore.special_item_all"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:echo_shard",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:figurine_4\"}",
+                "minecraft:custom_model_data": {
+                  "floats": [
+                    4.0
+                  ]
+                },
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.figurines"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.figurine_4"
+                  },
+                  {
+                    "translate": ""
+                  },
+                  {
+                    "translate": "pl.item.lore.special_item_all"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:echo_shard",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:figurine_5\"}",
+                "minecraft:custom_model_data": {
+                  "floats": [
+                    5.0
+                  ]
+                },
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.figurines"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.figurine_5"
+                  },
+                  {
+                    "translate": ""
+                  },
+                  {
+                    "translate": "pl.item.lore.special_item_all"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:echo_shard",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:figurine_6\"}",
+                "minecraft:custom_model_data": {
+                  "floats": [
+                    6.0
+                  ]
+                },
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.figurines"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.figurine_6"
+                  },
+                  {
+                    "translate": ""
+                  },
+                  {
+                    "translate": "pl.item.lore.special_item_all"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:echo_shard",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:figurine_7\"}",
+                "minecraft:custom_model_data": {
+                  "floats": [
+                    7.0
+                  ]
+                },
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.figurines"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.figurine_7"
+                  },
+                  {
+                    "translate": ""
+                  },
+                  {
+                    "translate": "pl.item.lore.special_item_all"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:echo_shard",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:figurine_8\"}",
+                "minecraft:custom_model_data": {
+                  "floats": [
+                    8.0
+                  ]
+                },
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.figurines"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.figurine_8"
+                  },
+                  {
+                    "translate": "pl.item.lore.figurine_8_a"
+                  },
+                  {
+                    "translate": ""
+                  },
+                  {
+                    "translate": "pl.item.lore.special_item_all"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:echo_shard",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:figurine_9\"}",
+                "minecraft:custom_model_data": {
+                  "floats": [
+                    9.0
+                  ]
+                },
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.figurines"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.figurine_9"
+                  },
+                  {
+                    "translate": ""
+                  },
+                  {
+                    "translate": "pl.item.lore.special_item_all"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:echo_shard",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:figurine_10\"}",
+                "minecraft:custom_model_data": {
+                  "floats": [
+                    10.0
+                  ]
+                },
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.figurines"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.figurine_10"
+                  },
+                  {
+                    "translate": ""
+                  },
+                  {
+                    "translate": "pl.item.lore.special_item_all"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:echo_shard",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:figurine_11\"}",
+                "minecraft:custom_model_data": {
+                  "floats": [
+                    11.0
+                  ]
+                },
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.figurines"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.figurine_11"
+                  },
+                  {
+                    "translate": ""
+                  },
+                  {
+                    "translate": "pl.item.lore.special_item_all"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:echo_shard",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:figurine_12\"}",
+                "minecraft:custom_model_data": {
+                  "floats": [
+                    12.0
+                  ]
+                },
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.figurines"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.figurine_12"
+                  },
+                  {
+                    "translate": ""
+                  },
+                  {
+                    "translate": "pl.item.lore.special_item_all"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:echo_shard",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:figurine_13\"}",
+                "minecraft:custom_model_data": {
+                  "floats": [
+                    13.0
+                  ]
+                },
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.figurines"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.figurine_13"
+                  },
+                  {
+                    "translate": ""
+                  },
+                  {
+                    "translate": "pl.item.lore.special_item_all"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

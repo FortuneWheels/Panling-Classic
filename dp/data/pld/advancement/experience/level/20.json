@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:experience_bottle"
+    },
+    "title": {
+      "translate": "pl.adv.lvl20.title"
+    },
+    "description": {
+      "translate": "pl.adv.lvl20.description"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "pld:experience/level/10",
+  "criteria": {
+    "level10": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "level": {
+                "min": 20
+              },
+              "advancements": {
+                "pld:experience/root": true
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

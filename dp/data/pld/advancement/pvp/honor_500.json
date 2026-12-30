@@ -1,0 +1,20 @@
+{
+  "parent": "pld:pvp/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:paper"
+    },
+    "title": {
+      "translate": "pl.adv.honor_500.title"
+    },
+    "description": {
+      "translate": "pl.adv.honor_500.description"
+    },
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "impossibe": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

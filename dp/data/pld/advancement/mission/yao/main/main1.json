@@ -1,0 +1,34 @@
+{
+  "parent": "pld:mission/yao/main/main0",
+  "display": {
+    "icon": {
+      "id": "minecraft:written_book"
+    },
+    "title": {
+      "translate": "pl.adv.yao_main1.title"
+    },
+    "description": {
+      "translate": "pl.adv.yao_main1.description"
+    },
+    "announce_to_chat": false,
+    "frame": "goal"
+  },
+  "criteria": {
+    "yao_main_1": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:written_book"
+          ],
+          "predicates": {
+            "minecraft:custom_data": "{id:\"panling:book_ym1\"}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "pld:adv/mission/yao/main/main1"
+  }
+}

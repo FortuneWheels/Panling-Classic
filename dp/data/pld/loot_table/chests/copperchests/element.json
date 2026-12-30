@@ -1,0 +1,94 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:emerald",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{chest:1,id:\"panling:metal\",instance:1}"
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 10,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bone",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{chest:1,id:\"panling:wood\",instance:1}"
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 10,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:string",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{chest:1,id:\"panling:water\",instance:1}"
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 10,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:blaze_rod",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{chest:1,id:\"panling:fire\",instance:1}"
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 10,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:magma_cream",
+          "weight": 1,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{chest:1,id:\"panling:earth\",instance:1}"
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 10,
+              "type": "minecraft:set_count"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

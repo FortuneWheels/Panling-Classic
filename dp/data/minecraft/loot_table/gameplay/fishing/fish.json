@@ -1,0 +1,79 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "weight": 60,
+          "name": "minecraft:cod",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:fish\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.fish"
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 25,
+          "name": "minecraft:salmon",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:salmon\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.salmon"
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 2,
+          "name": "minecraft:tropical_fish",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:tropical_fish\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.tropical_fish"
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 13,
+          "name": "minecraft:pufferfish",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:medicinal_liquor\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.medicinal_liquor"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.medicinal_liquor"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "pools": [
+    {
+      "rolls": 2,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_nugget",
+          "weight": 20,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.acore5"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.lore.rare5"
+                  },
+                  {
+                    "translate": "pl.item.lore.acore5a"
+                  },
+                  {
+                    "translate": "pl.item.lore.acore5b"
+                  }
+                ],
+                "minecraft:custom_data": "{id:\"panling:armor_core_5\"}",
+                "minecraft:enchantment_glint_override": true,
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:attribute_modifiers",
+                    "minecraft:unbreakable",
+                    "minecraft:enchantments"
+                  ]
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 10,
+          "name": "minecraft:diamond",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.wcore5"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.lore.rare5"
+                  },
+                  {
+                    "translate": "pl.item.lore.wcore5a"
+                  },
+                  {
+                    "translate": "pl.item.lore.wcoreb"
+                  }
+                ],
+                "minecraft:custom_data": "{id:\"panling:weapon_core_5\"}",
+                "minecraft:enchantment_glint_override": true,
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:attribute_modifiers",
+                    "minecraft:unbreakable",
+                    "minecraft:enchantments"
+                  ]
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 10,
+          "name": "minecraft:poisonous_potato",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.yy2"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.yy"
+                  }
+                ],
+                "minecraft:custom_data": "{id:\"panling:yy2\"}"
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 10,
+          "name": "minecraft:light_gray_dye",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:enchant_stonepart\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.enchant_stonepart"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.enchant_stoneparta"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stonepartb"
+                  }
+                ],
+                "minecraft:enchantment_glint_override": true,
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:attribute_modifiers",
+                    "minecraft:unbreakable",
+                    "minecraft:enchantments"
+                  ]
+                }
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 12,
+                "min": 3
+              },
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 60
+        }
+      ]
+    }
+  ]
+}

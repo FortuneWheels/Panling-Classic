@@ -1,0 +1,5 @@
+execute if block 1406 41 574 minecraft:dispenser{Items:[{Slot:0b,id:"minecraft:bone",count:1,components:{"minecraft:custom_data":{id:"panling:wood"}}},{Slot:3b,id:"minecraft:iron_nugget",count:1,components:{"minecraft:custom_data":{id:"panling:example_core"}}},{Slot:6b,id:"minecraft:glowstone_dust",count:1,components:{"minecraft:custom_data":{id:"panling:material_helmet"}}}]} run data merge block 1406 41 574 {Items:[{Slot:5b,components:{"minecraft:custom_data":{id:"panling:example_helmet"},"minecraft:custom_name":{translate:"pl.item.name.example_helmet"}},count:1,id:"minecraft:leather_helmet"}]}
+execute store result score @p[x=1406,y=41,z=574,distance=..5] dzsuccess run data get block 1406 41 574 Items[0].Slot
+playsound minecraft:block.anvil.use block @p[x=1406,y=41,z=574,distance=..5,scores={dzsuccess=5}]
+tellraw @p[x=1406,y=41,z=574,distance=..5,scores={dzsuccess=5}] {"translate":"pl.dzsuccess"}
+scoreboard players set @p[x=1406,y=41,z=574,distance=..5,scores={dzsuccess=5}] dzsuccess 0

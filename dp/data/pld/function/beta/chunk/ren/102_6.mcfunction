@@ -1,0 +1,13 @@
+#区块强加载
+forceload add 1625 109 1650 107
+#要做的事
+data modify block 1638 137 109 front_text.messages[1] set value {"translate":"pl.sign.ren18.text2"}
+setblock 1602 138 105 minecraft:command_block{Command:"function pld:npcs/ren/guard"} replace
+kill @e[type=villager,tag=!panling]
+execute as @e[type=skeleton] run function pld:system/clear_entity
+#区块卸载
+forceload remove 1625 109 1650 107
+#记分板数值增加以及bossbar修改
+function pld:beta/chunk/count
+#链接下一个chunk
+schedule function pld:beta/chunk/ren/102_7 1t

@@ -1,0 +1,43 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_axe"
+    },
+    "title": {
+      "translate": "pl.adv.axe3.title"
+    },
+    "description": {
+      "translate": "pl.adv.axe3.description"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "pld:experience/job/0/axe2",
+  "criteria": {
+    "sword0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:carrot_on_a_stick"
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{id:\"panling:axe3\"}"
+            }
+          }
+        ],
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "pld:experience/job/0/base": true
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

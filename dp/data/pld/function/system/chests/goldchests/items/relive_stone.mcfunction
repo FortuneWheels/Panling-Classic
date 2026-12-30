@@ -1,0 +1,3 @@
+execute if entity @s[nbt={Item:{components:{"minecraft:custom_data":{id:"panling:relive_stone"}}}}] run data merge entity @s {CustomName:{"translate":"pl.item.name.relifestone"}}
+execute if entity @s[nbt={Item:{components:{"minecraft:custom_data":{id:"panling:relive_stone"}}}}] run give @p[tag=classic_gold_owner] minecraft:nether_star[minecraft:custom_data={id:"panling:relive_stone"},minecraft:custom_name={translate:"pl.item.name.relifestone"}] 10
+execute if entity @s[nbt={Item:{components:{"minecraft:custom_data":{id:"panling:relive_stone"}}}}] run tellraw @p[tag=classic_gold_owner] {"text":"","extra":[{"translate":"pl.info.goldchest_open"},{"translate":"pl.item.name.relifestone"},{"text":" ×10","color":"white"}]}

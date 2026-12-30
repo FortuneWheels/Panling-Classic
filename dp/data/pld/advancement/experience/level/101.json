@@ -1,0 +1,41 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:experience_bottle"
+    },
+    "title": {
+      "translate": "pl.adv.lvl101.title"
+    },
+    "description": {
+      "translate": "pl.adv.lvl101.description"
+    },
+    "announce_to_chat": false,
+    "frame": "challenge",
+    "hidden": true
+  },
+  "parent": "pld:experience/level/100",
+  "criteria": {
+    "level10": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "level": {
+                "min": 101
+              },
+              "advancements": {
+                "pld:experience/root": true
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "pld:adv/experience/level/101"
+  }
+}

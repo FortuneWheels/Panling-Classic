@@ -1,0 +1,3 @@
+execute store result score @s monster_count run execute if entity @e[tag=panling,tag=monster,distance=..20]
+execute if score @s monster_count matches ..9 run summon minecraft:blaze ~ ~ ~ {CustomName:{translate:"pl.monster.south.blaze"},CustomNameVisible:1b,DeathLootTable:"pld:south/blaze",Health:35.0f,Tags:["panling","not_undead","monster","south_blaze","classic_mainland","classic_armor_resist_10","classic_enchant_resist_20"],attributes:[{base:35d,id:"minecraft:max_health"},{base:20d,id:"minecraft:follow_range"},{base:0.2d,id:"minecraft:movement_speed"},{base:0d,id:"minecraft:attack_damage"}],drop_chances:{mainhand:0.0,offhand:0.0}}
+kill @s

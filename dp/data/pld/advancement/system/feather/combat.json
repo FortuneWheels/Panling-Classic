@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "event": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:team": "monster"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "pld:system/feather/combat"
+  }
+}

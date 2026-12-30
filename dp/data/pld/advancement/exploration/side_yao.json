@@ -1,0 +1,20 @@
+{
+  "parent": "pld:exploration/race_yao",
+  "display": {
+    "icon": {
+      "id": "minecraft:paper"
+    },
+    "title": {
+      "translate": "pl.adv.yao_side.title"
+    },
+    "description": {
+      "translate": "pl.adv.yao_side.description"
+    },
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "impossibe": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

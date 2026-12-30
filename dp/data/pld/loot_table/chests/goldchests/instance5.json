@@ -1,0 +1,232 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "_comment": "金宝箱产物-副本产物",
+          "weight": 40,
+          "type": "minecraft:item",
+          "name": "minecraft:orange_dye",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:enchantment_glint_override": true,
+                "minecraft:custom_data": "{chest:1,id:\"panling:instance5_collection\",instance:5}"
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "_comment": "金宝箱产物-五阶防具核心",
+          "weight": 10,
+          "type": "minecraft:item",
+          "name": "minecraft:iron_nugget",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:enchantment_glint_override": true,
+                "minecraft:custom_data": "{chest:1,id:\"panling:armor_core_5\",instance:5}"
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "_comment": "金宝箱产物-灵玉简",
+          "weight": 15,
+          "type": "minecraft:item",
+          "name": "minecraft:diamond",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:enchantment_glint_override": true,
+                "minecraft:custom_data": "{chest:1,id:\"panling:weapon_core_5\",instance:5}"
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "_comment": "金宝箱产物-千炼玉",
+          "weight": 10,
+          "type": "minecraft:item",
+          "name": "minecraft:diamond",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:enchantment_glint_override": true,
+                "minecraft:custom_data": "{chest:1,id:\"panling:armor_core_52\",instance:5}"
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "_comment": "金宝箱产物-三阶附灵石",
+          "weight": 10,
+          "type": "minecraft:item",
+          "name": "minecraft:blue_dye",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:enchantment_glint_override": true,
+                "minecraft:custom_data": "{chest:1,id:\"panling:enchant_stone\",instance:5}"
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "_comment": "金宝箱产物-神器",
+          "weight": 10,
+          "type": "minecraft:loot_table",
+          "value": "pld:chests/goldchests/legend_instance5"
+        },
+        {
+          "_comment": "金宝箱产物-金元素",
+          "type": "minecraft:item",
+          "name": "minecraft:emerald",
+          "weight": 8,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{chest:1,id:\"panling:metal\",instance:5}"
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 50,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "_comment": "金宝箱产物-木元素",
+          "type": "minecraft:item",
+          "name": "minecraft:bone",
+          "weight": 8,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{chest:1,id:\"panling:wood\",instance:5}"
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 50,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "_comment": "金宝箱产物-水元素",
+          "type": "minecraft:item",
+          "name": "minecraft:string",
+          "weight": 8,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{chest:1,id:\"panling:water\",instance:5}"
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 50,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "_comment": "金宝箱产物-火元素",
+          "type": "minecraft:item",
+          "name": "minecraft:blaze_rod",
+          "weight": 8,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{chest:1,id:\"panling:fire\",instance:5}"
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 50,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "_comment": "金宝箱产物-土元素",
+          "type": "minecraft:item",
+          "name": "minecraft:magma_cream",
+          "weight": 8,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{chest:1,id:\"panling:earth\",instance:5}"
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 50,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "_comment": "金宝箱产物-重生石",
+          "type": "minecraft:item",
+          "name": "minecraft:nether_star",
+          "weight": 15,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{chest:1,id:\"panling:relive_stone\",instance:5}"
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 10,
+              "type": "minecraft:set_count"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:yellow_dye",
+          "weight": 10,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{chest:1,id:\"panling:goldkey\",instance:5}"
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

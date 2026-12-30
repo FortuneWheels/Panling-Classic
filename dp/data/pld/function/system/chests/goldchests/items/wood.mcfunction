@@ -1,0 +1,3 @@
+execute if entity @s[nbt={Item:{components:{"minecraft:custom_data":{id:"panling:wood"}}}}] run data merge entity @s {CustomName:{"translate":"pl.item.name.wood"}}
+execute if entity @s[nbt={Item:{components:{"minecraft:custom_data":{id:"panling:wood"}}}}] run give @p[tag=classic_gold_owner] minecraft:bone[minecraft:custom_data={id:"panling:wood"},minecraft:custom_name={translate:"pl.item.name.wood"}] 50
+execute if entity @s[nbt={Item:{components:{"minecraft:custom_data":{id:"panling:wood"}}}}] run tellraw @p[tag=classic_gold_owner] {"text":"","extra":[{"translate":"pl.info.goldchest_open"},{"translate":"pl.item.name.wood"},{"text":" ×50","color":"white"}]}

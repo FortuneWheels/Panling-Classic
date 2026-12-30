@@ -1,0 +1,89 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bamboo",
+          "weight": 10,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:rotten_bamboo\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.rotten_bamboo"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.rotten_bamboo"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:leather_boots",
+          "weight": 10,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:boot\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.boot"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.boot"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:leather",
+          "weight": 10,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:leather\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.leather"
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:spider_eye",
+          "weight": 10,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:spider_eye\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.spidereye"
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "weight": 10,
+          "value": "pld:fish_element"
+        }
+      ]
+    }
+  ]
+}

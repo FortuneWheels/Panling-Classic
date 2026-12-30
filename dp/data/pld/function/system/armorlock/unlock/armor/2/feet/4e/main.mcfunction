@@ -1,0 +1,1 @@
+data modify block ~ 255 ~ Items[0].components."minecraft:attribute_modifiers" set value [{amount:2,id:"minecraft:00000004-0000-0004-0000-000400000004",operation:"add_value",slot:"feet",type:"minecraft:armor"}]

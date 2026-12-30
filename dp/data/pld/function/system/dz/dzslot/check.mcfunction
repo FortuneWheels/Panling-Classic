@@ -1,0 +1,1 @@
+execute if block ~-3 ~-1 ~ minecraft:dispenser{Items:[{Slot:3b,id:"minecraft:iron_nugget",count:1,components:{"minecraft:custom_data":{id:"panling:armor_core_processed"}}}]} run function pld:system/dz/dzslot/main

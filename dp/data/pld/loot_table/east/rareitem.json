@@ -1,0 +1,70 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_nugget",
+          "weight": 20,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.acore3"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.lore.rare3"
+                  },
+                  {
+                    "translate": "pl.item.lore.acore3a"
+                  },
+                  {
+                    "translate": "pl.item.lore.acore3b"
+                  }
+                ],
+                "minecraft:custom_data": "{id:\"panling:armor_core_3\"}",
+                "minecraft:enchantment_glint_override": true,
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:attribute_modifiers",
+                    "minecraft:unbreakable",
+                    "minecraft:enchantments"
+                  ]
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:poisonous_potato",
+          "weight": 20,
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.yy1"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.yy"
+                  }
+                ],
+                "minecraft:custom_data": "{id:\"panling:yy1\"}"
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "pld:monster/items/relife_stone",
+          "weight": 20
+        }
+      ]
+    }
+  ]
+}

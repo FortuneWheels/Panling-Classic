@@ -1,0 +1,94 @@
+{
+  "parent": "pld:other/friends",
+  "display": {
+    "icon": {
+      "id": "minecraft:blaze_powder"
+    },
+    "title": {
+      "translate": "pl.adv.friends_all.title"
+    },
+    "description": {
+      "translate": "pl.adv.friends_all.description"
+    },
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "yh0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "minecraft:custom_data": "{id:\"panling:yh0\"}"
+            }
+          }
+        ]
+      }
+    },
+    "yh1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "minecraft:custom_data": "{id:\"panling:yh1\"}"
+            }
+          }
+        ]
+      }
+    },
+    "yh2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "minecraft:custom_data": "{id:\"panling:yh2\"}"
+            }
+          }
+        ]
+      }
+    },
+    "yh3": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "minecraft:custom_data": "{id:\"panling:yh3\"}"
+            }
+          }
+        ]
+      }
+    },
+    "yh4": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "minecraft:custom_data": "{id:\"panling:yh4\"}"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "yh0"
+    ],
+    [
+      "yh1"
+    ],
+    [
+      "yh2"
+    ],
+    [
+      "yh3"
+    ],
+    [
+      "yh4"
+    ]
+  ]
+}

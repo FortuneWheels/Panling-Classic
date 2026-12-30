@@ -1,0 +1,25 @@
+{
+  "pack": {
+    "min_format": [
+      129,
+      0
+    ],
+    "max_format": [
+      129,
+      0
+    ],
+    "description": "盘灵古域经典版 · ex1.0.0 数据包"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "minecraft",
+        "path": "recipe/.*"
+      },
+      {
+        "namespace": "minecraft",
+        "path": "advancement/.*"
+      }
+    ]
+  }
+}

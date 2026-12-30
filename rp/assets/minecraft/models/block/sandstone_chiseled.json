@@ -1,0 +1,11 @@
+{
+    "parent": "block/cube",
+    "textures": {
+        "up": "block/sandstone_smooth",
+		"down": "block/sandstone_bottom",
+        "north": "block/chiseled_sandstone",
+		"south": "block/chiseled_sandstone",
+		"west": "block/other/sandstone_carved_1",
+		"east": "block/other/sandstone_carved_1"
+    }
+}

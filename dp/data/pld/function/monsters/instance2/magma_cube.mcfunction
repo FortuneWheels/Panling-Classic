@@ -1,0 +1,3 @@
+execute store result score @s monster_count run execute if entity @e[tag=panling,tag=monster,distance=..20]
+execute if score @s monster_count matches ..9 run summon minecraft:magma_cube ~ ~ ~ {CustomName:{translate:"pl.monster.instance2.magma_cube"},CustomNameVisible:1b,DeathLootTable:"pld:instance2/magma_cube",Health:80.0f,Size:3,Tags:["panling","not_undead","monster","classic_armor_resist_40","classic_enchant_resist_10"],attributes:[{base:80d,id:"minecraft:max_health"},{base:25d,id:"minecraft:follow_range"},{base:0.2d,id:"minecraft:movement_speed"},{base:4d,id:"minecraft:attack_damage"}],drop_chances:{mainhand:0.0,offhand:0.0}}
+kill @s

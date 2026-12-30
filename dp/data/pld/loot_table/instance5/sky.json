@@ -1,0 +1,40 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:snowball",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:instance5_snowball\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.instance5_snowball"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.instance5_snowballa"
+                  },
+                  {
+                    "translate": "pl.item.lore.instance5_snowballb"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 8,
+                "min": 4
+              },
+              "type": "minecraft:set_count"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

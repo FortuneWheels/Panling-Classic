@@ -1,0 +1,11 @@
+scoreboard players set @s block_count 0
+attribute @s movement_speed modifier remove minecraft:00000010-0000-0000-0000-000000000001
+attribute @s movement_speed modifier remove minecraft:00000010-0000-0000-0000-000000000002
+attribute @s movement_speed modifier remove minecraft:00000010-0000-0000-0000-000000000003
+attribute @s movement_speed modifier remove minecraft:00000010-0000-0000-0000-000000000004
+attribute @s movement_speed modifier remove minecraft:00000010-0000-0000-0000-000000000005
+attribute @s movement_speed modifier remove minecraft:00000010-0000-0000-0000-000000000006
+attribute @s movement_speed modifier remove minecraft:00000010-0000-0000-0000-000000000007
+attribute @s movement_speed modifier remove minecraft:00000010-0000-0000-0000-000000000008
+attribute @s movement_speed modifier remove minecraft:00000010-0000-0000-0000-000000000009
+attribute @s movement_speed modifier remove minecraft:00000010-0000-0000-0000-000000000010

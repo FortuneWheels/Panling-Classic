@@ -1,0 +1,386 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "weight": 1,
+          "type": "minecraft:item",
+          "name": "minecraft:blue_dye",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{enchant_id:1,id:\"panling:enchant_stone\",lvl:3,type:1}",
+                "minecraft:custom_model_data": {
+                  "floats": [
+                    2.0
+                  ]
+                },
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.enchant_stone1"
+                },
+                "minecraft:enchantments": {
+                  "minecraft:protection": 1
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.enchant_stonea"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stoneb"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stonec"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stoned1301"
+                  }
+                ],
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:enchantments"
+                  ],
+                  "hide_tooltip": false
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "type": "minecraft:item",
+          "name": "minecraft:blue_dye",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{enchant_id:2,id:\"panling:enchant_stone\",lvl:3,type:1}",
+                "minecraft:custom_model_data": {
+                  "floats": [
+                    2.0
+                  ]
+                },
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.enchant_stone1"
+                },
+                "minecraft:enchantments": {
+                  "minecraft:protection": 1
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.enchant_stonea"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stoneb"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stonec"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stoned1302"
+                  }
+                ],
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:enchantments"
+                  ],
+                  "hide_tooltip": false
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "type": "minecraft:item",
+          "name": "minecraft:blue_dye",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{enchant_id:3,id:\"panling:enchant_stone\",lvl:3,type:1}",
+                "minecraft:custom_model_data": {
+                  "floats": [
+                    2.0
+                  ]
+                },
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.enchant_stone1"
+                },
+                "minecraft:enchantments": {
+                  "minecraft:protection": 1
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.enchant_stonea"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stoneb"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stonec"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stoned1303"
+                  }
+                ],
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:enchantments"
+                  ],
+                  "hide_tooltip": false
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "type": "minecraft:item",
+          "name": "minecraft:blue_dye",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{enchant_id:4,id:\"panling:enchant_stone\",lvl:3,type:1}",
+                "minecraft:custom_model_data": {
+                  "floats": [
+                    2.0
+                  ]
+                },
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.enchant_stone1"
+                },
+                "minecraft:enchantments": {
+                  "minecraft:protection": 1
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.enchant_stonea"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stoneb"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stonec"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stoned1304"
+                  }
+                ],
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:enchantments"
+                  ],
+                  "hide_tooltip": false
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "type": "minecraft:item",
+          "name": "minecraft:blue_dye",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{enchant_id:5,id:\"panling:enchant_stone\",lvl:3,type:1}",
+                "minecraft:custom_model_data": {
+                  "floats": [
+                    2.0
+                  ]
+                },
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.enchant_stone1"
+                },
+                "minecraft:enchantments": {
+                  "minecraft:protection": 1
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.enchant_stonea"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stoneb"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stonec"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stoned1305"
+                  }
+                ],
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:enchantments"
+                  ],
+                  "hide_tooltip": false
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "type": "minecraft:item",
+          "name": "minecraft:blue_dye",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{enchant_id:1,id:\"panling:enchant_stone\",lvl:3,type:2}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.enchant_stone2"
+                },
+                "minecraft:enchantments": {
+                  "minecraft:protection": 1
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.enchant_stonea"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stoneb"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stonec"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stoned2301"
+                  }
+                ],
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:enchantments"
+                  ],
+                  "hide_tooltip": false
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "type": "minecraft:item",
+          "name": "minecraft:blue_dye",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{enchant_id:2,id:\"panling:enchant_stone\",lvl:3,type:2}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.enchant_stone2"
+                },
+                "minecraft:enchantments": {
+                  "minecraft:protection": 1
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.enchant_stonea"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stoneb"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stonec"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stoned2302"
+                  }
+                ],
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:enchantments"
+                  ],
+                  "hide_tooltip": false
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "type": "minecraft:item",
+          "name": "minecraft:blue_dye",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{enchant_id:3,id:\"panling:enchant_stone\",lvl:3,type:2}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.enchant_stone2"
+                },
+                "minecraft:enchantments": {
+                  "minecraft:protection": 1
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.enchant_stonea"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stoneb"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stonec"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stoned2303"
+                  }
+                ],
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:enchantments"
+                  ],
+                  "hide_tooltip": false
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "type": "minecraft:item",
+          "name": "minecraft:blue_dye",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{enchant_id:4,id:\"panling:enchant_stone\",lvl:3,type:2}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.enchant_stone2"
+                },
+                "minecraft:enchantments": {
+                  "minecraft:protection": 1
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.enchant_stonea"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stoneb"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stonec"
+                  },
+                  {
+                    "translate": "pl.item.lore.enchant_stoned2304"
+                  }
+                ],
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:enchantments"
+                  ],
+                  "hide_tooltip": false
+                }
+              },
+              "type": "minecraft:set_components"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

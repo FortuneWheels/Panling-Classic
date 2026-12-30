@@ -1,0 +1,3 @@
+execute if block ~ 255 ~ chest{Items:[{Slot:0b,components:{"minecraft:custom_data":{enchant_id:4,enchant_lvl:1}}}]} run data modify block ~ 255 ~ Items[0].components."minecraft:enchantments" set value {thorns:1}
+execute if block ~ 255 ~ chest{Items:[{Slot:0b,components:{"minecraft:custom_data":{enchant_id:4,enchant_lvl:2}}}]} run data modify block ~ 255 ~ Items[0].components."minecraft:enchantments" set value {thorns:2}
+execute if block ~ 255 ~ chest{Items:[{Slot:0b,components:{"minecraft:custom_data":{enchant_id:4,enchant_lvl:3}}}]} run data modify block ~ 255 ~ Items[0].components."minecraft:enchantments" set value {thorns:3}

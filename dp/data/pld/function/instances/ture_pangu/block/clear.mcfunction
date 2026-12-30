@@ -1,0 +1,6 @@
+clear @a minecraft:diamond_block[minecraft:custom_data~{id:"panling:zf_increase_block"}]
+clear @a minecraft:brown_stained_glass[minecraft:custom_data~{id:"panling:zf_core_earth"}]
+clear @a minecraft:lime_stained_glass[minecraft:custom_data~{id:"panling:zf_core_wood"}]
+clear @a minecraft:blue_stained_glass[minecraft:custom_data~{id:"panling:zf_core_water"}]
+clear @a minecraft:red_stained_glass[minecraft:custom_data~{id:"panling:zf_core_fire"}]
+clear @a minecraft:yellow_stained_glass[minecraft:custom_data~{id:"panling:zf_core_metal"}]

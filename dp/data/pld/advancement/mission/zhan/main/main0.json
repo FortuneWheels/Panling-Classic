@@ -1,0 +1,34 @@
+{
+  "parent": "pld:mission/zhan/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:paper"
+    },
+    "title": {
+      "translate": "pl.adv.zhan_main0.title"
+    },
+    "description": {
+      "translate": "pl.adv.zhan_main0.description"
+    },
+    "announce_to_chat": false,
+    "frame": "goal"
+  },
+  "criteria": {
+    "zhan_main_0": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:paper"
+          ],
+          "predicates": {
+            "minecraft:custom_data": "{id:\"panling:leadingpaper3\"}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "pld:adv/mission/zhan/main/main0"
+  }
+}

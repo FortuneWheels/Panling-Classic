@@ -1,0 +1,36 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:slime_ball",
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{id:\"panling:instance5_dirt\"}",
+                "minecraft:custom_name": {
+                  "translate": "pl.item.name.instance5_dirt"
+                },
+                "minecraft:lore": [
+                  {
+                    "translate": "pl.item.lore.instance5_dirta"
+                  },
+                  {
+                    "translate": "pl.item.lore.instance5_dirtb"
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            },
+            {
+              "count": 1,
+              "type": "minecraft:set_count"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

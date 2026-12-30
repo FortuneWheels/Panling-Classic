@@ -1,0 +1,20 @@
+{
+  "parent": "pld:exploration/race",
+  "display": {
+    "icon": {
+      "id": "minecraft:purple_dye"
+    },
+    "title": {
+      "translate": "pl.adv.yao.title"
+    },
+    "description": {
+      "translate": "pl.adv.yao.description"
+    },
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "impossibe": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

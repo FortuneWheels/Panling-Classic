@@ -1,0 +1,11 @@
+#区块强加载
+forceload add 237 136
+#要做的事
+setblock 237 42 136 minecraft:command_block{Command:"function pld:npcs/middle/chat37"} replace
+kill @e[type=villager,tag=!panling]
+#区块卸载
+forceload remove 237 136
+#记分板数值增加以及bossbar修改
+function pld:beta/chunk/count
+#链接下一个chunk
+schedule function pld:beta/chunk/middle/14_11 1t
